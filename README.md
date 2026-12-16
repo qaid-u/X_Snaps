@@ -21,6 +21,10 @@
 
 ## 🎬 Demo
 
+[**Open the live PWA demo**](https://snap-reality-preview.vercel.app)
+
+Try all 20 effects on the generated scene, or click **Start camera** to use your webcam. Install it through **Install app** or the browser's install menu. The generated demo works offline after the first successful visit. [PWA installation and testing](docs/PWA_DEMO.md)
+
 The output starts with an animated DEMO scene that needs no camera or files. The clip below is a 12 second excerpt of it cycling through effects and transitions.
 
 <p align="center">

@@ -4,6 +4,8 @@
 
 The installable web demo passed the complete validation gate and an offline production-build test. A second performance smoke passed against a matching Intel/Chrome baseline. The prior NVIDIA results are retained separately. See [PWA validation](reports/iterations/12-pwa-preview.md) and [web demo instructions](docs/PWA_DEMO.md).
 
+The [Vercel web preview](https://snap-reality-preview.vercel.app) reached READY and passed hosted offline, synthetic camera, local-model and Chrome installability checks. Its deployment uses GitHub source commit `b7b47fd`.
+
 ## 2026-11-12 — Windows OBS application audit
 
 Preserved the existing TouchDesigner project and its DEMO benchmark. Re-ran the native tests, fixed the lost microphone error detail, and passed 51 of 53 tests with two environment skips. See the [audit report](reports/iterations/00-native-audit.md).

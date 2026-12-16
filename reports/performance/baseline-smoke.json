@@ -1,12 +1,12 @@
 {
-  "at": "2026-11-12T00:12:32.839Z",
+  "at": "2026-12-16T06:50:23.778Z",
   "settings": {
     "fixture": "procedural-demo-v1",
     "mode": "smoke",
     "os": "win32 10.0.26300",
     "cpu": "12th Gen Intel(R) Core(TM) i7-12650H",
-    "browser": "157.0.8103.39",
-    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "browser": "158.0.8127.108",
+    "gpu": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
     "width": 1280,
     "height": 720,
     "fpsTarget": 30,
@@ -20,11 +20,11 @@
       "id": 0,
       "stats": {
         "render": {
-          "count": 26,
-          "mean": 30.799999999992835,
-          "p50": 30.5,
-          "p95": 36.6999999997206,
-          "p99": 36.89999999990687
+          "count": 50,
+          "mean": 33.31800000011921,
+          "p50": 33.30000001192093,
+          "p95": 34.20000001788139,
+          "p99": 35.19999998807907
         },
         "source": {
           "count": 0,
@@ -33,22 +33,22 @@
           "p95": null,
           "p99": null
         },
-        "renderFps": 32.46753246754002,
+        "renderFps": 30.013806350814033,
         "sourceFps": null,
         "longFrameRatio": 0,
         "cpu": {
-          "count": 27,
-          "mean": 0.2333333332746945,
-          "p50": 0.20000000018626451,
-          "p95": 0.40000000037252903,
-          "p99": 0.5
+          "count": 51,
+          "mean": 0.1960784302038305,
+          "p50": 0.19999998807907104,
+          "p95": 0.4000000059604645,
+          "p99": 0.4000000059604645
         },
         "gpu": {
-          "count": 26,
-          "mean": 0.23240861538461546,
-          "p50": 0.232448,
-          "p95": 0.23552,
-          "p99": 0.23552
+          "count": 51,
+          "mean": 6.597581294117648,
+          "p50": 6.71901,
+          "p95": 6.785052,
+          "p99": 6.885833
         },
         "hand": {
           "count": 0,
@@ -57,27 +57,88 @@
           "p95": null,
           "p99": null
         },
+        "segmentation": {
+          "count": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
         "latency": {
           "count": 1,
-          "mean": 152.3000000002794,
-          "p50": 152.3000000002794,
-          "p95": 152.3000000002794,
-          "p99": 152.3000000002794
+          "mean": 17.19999998807907,
+          "p50": 17.19999998807907,
+          "p95": 17.19999998807907,
+          "p99": 17.19999998807907
         },
         "skippedInference": 0,
-        "initialMs": 46.39999999990687,
-        "warmupMs": 4263.700000000186,
+        "skippedMasks": 0,
+        "initialMs": 70.90000000596046,
+        "warmupMs": 5287.5999999940395,
         "effect": 0,
         "width": 1280,
         "height": 720,
-        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "gpuName": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
         "programs": 2,
-        "textures": 5,
+        "textures": 7,
         "profile": "Balanced",
         "reason": "Balanced selected",
         "handStatus": "Hand tracking off",
+        "scope": 0,
+        "backgroundEffect": 3,
+        "maskFresh": false,
+        "maskStatus": "Off",
+        "sourceWidth": 0,
+        "sourceHeight": 0,
         "effectAmount": 0.5,
-        "historyFrames": 0
+        "historyFrames": 0,
+        "recording": "idle",
+        "mirror": false,
+        "cover": false,
+        "trackingEnabled": true,
+        "sensitivity": 0.5,
+        "selectedProfile": 1,
+        "locked": true,
+        "strength": 1,
+        "transition": {
+          "style": -1,
+          "duration": 240,
+          "strength": 0.7,
+          "reducedFlash": true,
+          "eased": true
+        },
+        "playlist": {
+          "ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "shuffle": false
+        },
+        "detectionMode": 0,
+        "snapCount": 0,
+        "cooldown": 650,
+        "micState": "off",
+        "micMessage": "Microphone off",
+        "micLevel": 0,
+        "micSensitivity": 0.5
       }
     },
     {
@@ -85,11 +146,11 @@
       "id": 1,
       "stats": {
         "render": {
-          "count": 25,
-          "mean": 34.88800000000745,
-          "p50": 30.59999999962747,
-          "p95": 36.5,
-          "p99": 133.20000000018626
+          "count": 49,
+          "mean": 33.326530612244895,
+          "p50": 33.30000001192093,
+          "p95": 34.19999998807907,
+          "p99": 35.099999994039536
         },
         "source": {
           "count": 0,
@@ -98,22 +159,22 @@
           "p95": null,
           "p99": null
         },
-        "renderFps": 28.663150653513714,
+        "renderFps": 30.006123698714028,
         "sourceFps": null,
-        "longFrameRatio": 0.04,
+        "longFrameRatio": 0,
         "cpu": {
-          "count": 26,
-          "mean": 0.21538461537028736,
-          "p50": 0.20000000018626451,
-          "p95": 0.39999999990686774,
-          "p99": 0.39999999990686774
+          "count": 50,
+          "mean": 0.23000000178813934,
+          "p50": 0.20000001788139343,
+          "p95": 0.4000000059604645,
+          "p99": 0.4000000059604645
         },
         "gpu": {
-          "count": 26,
-          "mean": 0.08262892307692307,
-          "p50": 0.0768,
-          "p95": 0.082944,
-          "p99": 0.231424
+          "count": 50,
+          "mean": 2.55705268,
+          "p50": 2.461927,
+          "p95": 2.742291,
+          "p99": 6.7375
         },
         "hand": {
           "count": 0,
@@ -122,27 +183,88 @@
           "p95": null,
           "p99": null
         },
+        "segmentation": {
+          "count": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
         "latency": {
           "count": 1,
-          "mean": 16.700000000186265,
-          "p50": 16.700000000186265,
-          "p95": 16.700000000186265,
-          "p99": 16.700000000186265
+          "mean": 19.30000001192093,
+          "p50": 19.30000001192093,
+          "p95": 19.30000001192093,
+          "p99": 19.30000001192093
         },
         "skippedInference": 0,
-        "initialMs": 46.39999999990687,
-        "warmupMs": 4263.700000000186,
+        "skippedMasks": 0,
+        "initialMs": 70.90000000596046,
+        "warmupMs": 5287.5999999940395,
         "effect": 1,
         "width": 1280,
         "height": 720,
-        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "gpuName": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
         "programs": 2,
-        "textures": 5,
+        "textures": 7,
         "profile": "Balanced",
         "reason": "Balanced selected",
         "handStatus": "Hand tracking off",
+        "scope": 0,
+        "backgroundEffect": 3,
+        "maskFresh": false,
+        "maskStatus": "Off",
+        "sourceWidth": 0,
+        "sourceHeight": 0,
         "effectAmount": 0.5,
-        "historyFrames": 0
+        "historyFrames": 0,
+        "recording": "idle",
+        "mirror": false,
+        "cover": false,
+        "trackingEnabled": true,
+        "sensitivity": 0.5,
+        "selectedProfile": 1,
+        "locked": true,
+        "strength": 1,
+        "transition": {
+          "style": -1,
+          "duration": 240,
+          "strength": 0.7,
+          "reducedFlash": true,
+          "eased": true
+        },
+        "playlist": {
+          "ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "shuffle": false
+        },
+        "detectionMode": 0,
+        "snapCount": 0,
+        "cooldown": 650,
+        "micState": "off",
+        "micMessage": "Microphone off",
+        "micLevel": 0,
+        "micSensitivity": 0.5
       }
     },
     {
@@ -150,11 +272,11 @@
       "id": 2,
       "stats": {
         "render": {
-          "count": 28,
-          "mean": 31.15714285713953,
-          "p50": 30.399999999906868,
-          "p95": 36.799999999813735,
-          "p99": 37
+          "count": 49,
+          "mean": 33.316326530612244,
+          "p50": 33.29999998211861,
+          "p95": 34.599999994039536,
+          "p99": 34.900000005960464
         },
         "source": {
           "count": 0,
@@ -163,22 +285,22 @@
           "p95": null,
           "p99": null
         },
-        "renderFps": 32.09536909674804,
+        "renderFps": 30.015313935681473,
         "sourceFps": null,
         "longFrameRatio": 0,
         "cpu": {
-          "count": 29,
-          "mean": 0.1862068965163981,
-          "p50": 0.19999999972060323,
-          "p95": 0.3000000002793968,
-          "p99": 0.3000000002793968
+          "count": 50,
+          "mean": 0.22000000178813933,
+          "p50": 0.20000001788139343,
+          "p95": 0.4000000059604645,
+          "p99": 0.5
         },
         "gpu": {
-          "count": 28,
-          "mean": 0.06875428571428573,
-          "p50": 0.068608,
-          "p95": 0.07168,
-          "p99": 0.077824
+          "count": 50,
+          "mean": 2.3451297600000003,
+          "p50": 2.23552,
+          "p95": 2.99026,
+          "p99": 3.047395
         },
         "hand": {
           "count": 0,
@@ -187,27 +309,88 @@
           "p95": null,
           "p99": null
         },
+        "segmentation": {
+          "count": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
         "latency": {
           "count": 1,
-          "mean": 75.70000000018626,
-          "p50": 75.70000000018626,
-          "p95": 75.70000000018626,
-          "p99": 75.70000000018626
+          "mean": 9.299999982118607,
+          "p50": 9.299999982118607,
+          "p95": 9.299999982118607,
+          "p99": 9.299999982118607
         },
         "skippedInference": 0,
-        "initialMs": 46.39999999990687,
-        "warmupMs": 4263.700000000186,
+        "skippedMasks": 0,
+        "initialMs": 70.90000000596046,
+        "warmupMs": 5287.5999999940395,
         "effect": 2,
         "width": 1280,
         "height": 720,
-        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "gpuName": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
         "programs": 2,
-        "textures": 5,
+        "textures": 7,
         "profile": "Balanced",
         "reason": "Balanced selected",
         "handStatus": "Hand tracking off",
+        "scope": 0,
+        "backgroundEffect": 3,
+        "maskFresh": false,
+        "maskStatus": "Off",
+        "sourceWidth": 0,
+        "sourceHeight": 0,
         "effectAmount": 0.5,
-        "historyFrames": 0
+        "historyFrames": 0,
+        "recording": "idle",
+        "mirror": false,
+        "cover": false,
+        "trackingEnabled": true,
+        "sensitivity": 0.5,
+        "selectedProfile": 1,
+        "locked": true,
+        "strength": 1,
+        "transition": {
+          "style": -1,
+          "duration": 240,
+          "strength": 0.7,
+          "reducedFlash": true,
+          "eased": true
+        },
+        "playlist": {
+          "ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "shuffle": false
+        },
+        "detectionMode": 0,
+        "snapCount": 0,
+        "cooldown": 650,
+        "micState": "off",
+        "micMessage": "Microphone off",
+        "micLevel": 0,
+        "micSensitivity": 0.5
       }
     },
     {
@@ -215,11 +398,11 @@
       "id": 3,
       "stats": {
         "render": {
-          "count": 28,
-          "mean": 33.339285714285715,
-          "p50": 30.899999999906868,
-          "p95": 36.60000000009313,
-          "p99": 36.700000000186265
+          "count": 49,
+          "mean": 33.32244897983512,
+          "p50": 33.30000001192093,
+          "p95": 34,
+          "p99": 34.80000001192093
         },
         "source": {
           "count": 0,
@@ -228,22 +411,22 @@
           "p95": null,
           "p99": null
         },
-        "renderFps": 29.994643813604714,
+        "renderFps": 30.009799117860272,
         "sourceFps": null,
         "longFrameRatio": 0,
         "cpu": {
-          "count": 29,
-          "mean": 0.21034482755730377,
-          "p50": 0.20000000018626451,
-          "p95": 0.3000000002793968,
-          "p99": 0.3000000002793968
+          "count": 50,
+          "mean": 0.258000003695488,
+          "p50": 0.20000001788139343,
+          "p95": 0.4000000059604645,
+          "p99": 0.5
         },
         "gpu": {
-          "count": 29,
-          "mean": 0.04374951724137932,
-          "p50": 0.043008,
-          "p95": 0.048128,
-          "p99": 0.067584
+          "count": 50,
+          "mean": 2.0557672799999995,
+          "p50": 1.737708,
+          "p95": 3.296927,
+          "p99": 3.753437
         },
         "hand": {
           "count": 0,
@@ -252,27 +435,88 @@
           "p95": null,
           "p99": null
         },
+        "segmentation": {
+          "count": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
         "latency": {
           "count": 1,
-          "mean": 18.5,
-          "p50": 18.5,
-          "p95": 18.5,
-          "p99": 18.5
+          "mean": 11.5,
+          "p50": 11.5,
+          "p95": 11.5,
+          "p99": 11.5
         },
         "skippedInference": 0,
-        "initialMs": 46.39999999990687,
-        "warmupMs": 4263.700000000186,
+        "skippedMasks": 0,
+        "initialMs": 70.90000000596046,
+        "warmupMs": 5287.5999999940395,
         "effect": 3,
         "width": 1280,
         "height": 720,
-        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "gpuName": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
         "programs": 2,
-        "textures": 5,
+        "textures": 7,
         "profile": "Balanced",
         "reason": "Balanced selected",
         "handStatus": "Hand tracking off",
+        "scope": 0,
+        "backgroundEffect": 3,
+        "maskFresh": false,
+        "maskStatus": "Off",
+        "sourceWidth": 0,
+        "sourceHeight": 0,
         "effectAmount": 0.5,
-        "historyFrames": 0
+        "historyFrames": 0,
+        "recording": "idle",
+        "mirror": false,
+        "cover": false,
+        "trackingEnabled": true,
+        "sensitivity": 0.5,
+        "selectedProfile": 1,
+        "locked": true,
+        "strength": 1,
+        "transition": {
+          "style": -1,
+          "duration": 240,
+          "strength": 0.7,
+          "reducedFlash": true,
+          "eased": true
+        },
+        "playlist": {
+          "ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "shuffle": false
+        },
+        "detectionMode": 0,
+        "snapCount": 0,
+        "cooldown": 650,
+        "micState": "off",
+        "micMessage": "Microphone off",
+        "micLevel": 0,
+        "micSensitivity": 0.5
       }
     },
     {
@@ -280,11 +524,11 @@
       "id": 4,
       "stats": {
         "render": {
-          "count": 27,
-          "mean": 33.52222222222567,
-          "p50": 36,
-          "p95": 36.8000000002794,
-          "p99": 38.6999999997206
+          "count": 49,
+          "mean": 33.31836734681713,
+          "p50": 33.30000001192093,
+          "p95": 33.599999994039536,
+          "p99": 34.599999994039536
         },
         "source": {
           "count": 0,
@@ -293,22 +537,22 @@
           "p95": null,
           "p99": null
         },
-        "renderFps": 29.830957905200776,
+        "renderFps": 30.01347543806131,
         "sourceFps": null,
         "longFrameRatio": 0,
         "cpu": {
-          "count": 28,
-          "mean": 0.16071428571428573,
-          "p50": 0.19999999972060323,
-          "p95": 0.2999999998137355,
-          "p99": 0.2999999998137355
+          "count": 50,
+          "mean": 0.24199999928474425,
+          "p50": 0.20000001788139343,
+          "p95": 0.4000000059604645,
+          "p99": 0.5
         },
         "gpu": {
-          "count": 28,
-          "mean": 0.0746422857142857,
-          "p50": 0.075776,
-          "p95": 0.0768,
-          "p99": 0.0768
+          "count": 50,
+          "mean": 2.67726522,
+          "p50": 2.566302,
+          "p95": 3.428333,
+          "p99": 5.574479
         },
         "hand": {
           "count": 0,
@@ -317,27 +561,88 @@
           "p95": null,
           "p99": null
         },
+        "segmentation": {
+          "count": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
         "latency": {
           "count": 1,
-          "mean": 24,
-          "p50": 24,
-          "p95": 24,
-          "p99": 24
+          "mean": 7.199999988079071,
+          "p50": 7.199999988079071,
+          "p95": 7.199999988079071,
+          "p99": 7.199999988079071
         },
         "skippedInference": 0,
-        "initialMs": 46.39999999990687,
-        "warmupMs": 4263.700000000186,
+        "skippedMasks": 0,
+        "initialMs": 70.90000000596046,
+        "warmupMs": 5287.5999999940395,
         "effect": 4,
         "width": 1280,
         "height": 720,
-        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "gpuName": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
         "programs": 2,
-        "textures": 5,
+        "textures": 7,
         "profile": "Balanced",
         "reason": "Balanced selected",
         "handStatus": "Hand tracking off",
+        "scope": 0,
+        "backgroundEffect": 3,
+        "maskFresh": false,
+        "maskStatus": "Off",
+        "sourceWidth": 0,
+        "sourceHeight": 0,
         "effectAmount": 0.5,
-        "historyFrames": 0
+        "historyFrames": 0,
+        "recording": "idle",
+        "mirror": false,
+        "cover": false,
+        "trackingEnabled": true,
+        "sensitivity": 0.5,
+        "selectedProfile": 1,
+        "locked": true,
+        "strength": 1,
+        "transition": {
+          "style": -1,
+          "duration": 240,
+          "strength": 0.7,
+          "reducedFlash": true,
+          "eased": true
+        },
+        "playlist": {
+          "ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "shuffle": false
+        },
+        "detectionMode": 0,
+        "snapCount": 0,
+        "cooldown": 650,
+        "micState": "off",
+        "micMessage": "Microphone off",
+        "micLevel": 0,
+        "micSensitivity": 0.5
       }
     },
     {
@@ -345,11 +650,11 @@
       "id": 5,
       "stats": {
         "render": {
-          "count": 27,
-          "mean": 34.10740740740396,
-          "p50": 34.799999999813735,
-          "p95": 37.39999999990687,
-          "p99": 54.60000000009313
+          "count": 48,
+          "mean": 43.02916666679084,
+          "p50": 33.30000001192093,
+          "p95": 33.80000001192093,
+          "p99": 518.2000000178814
         },
         "source": {
           "count": 0,
@@ -358,22 +663,22 @@
           "p95": null,
           "p99": null
         },
-        "renderFps": 29.319144315346648,
+        "renderFps": 23.240050353375366,
         "sourceFps": null,
-        "longFrameRatio": 0.037037037037037035,
+        "longFrameRatio": 0.020833333333333332,
         "cpu": {
-          "count": 28,
-          "mean": 0.2607142857575257,
-          "p50": 0.2999999998137355,
-          "p95": 0.39999999990686774,
-          "p99": 0.40000000037252903
+          "count": 49,
+          "mean": 0.228571425287091,
+          "p50": 0.19999998807907104,
+          "p95": 0.3999999761581421,
+          "p99": 0.5
         },
         "gpu": {
-          "count": 28,
-          "mean": 0.05394285714285716,
-          "p50": 0.053248,
-          "p95": 0.059392,
-          "p99": 0.075776
+          "count": 49,
+          "mean": 1.9432871836734702,
+          "p50": 1.801822,
+          "p95": 2.747916,
+          "p99": 3.424531
         },
         "hand": {
           "count": 0,
@@ -382,27 +687,88 @@
           "p95": null,
           "p99": null
         },
+        "segmentation": {
+          "count": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
         "latency": {
           "count": 1,
-          "mean": 27.700000000186265,
-          "p50": 27.700000000186265,
-          "p95": 27.700000000186265,
-          "p99": 27.700000000186265
+          "mean": 11.299999982118607,
+          "p50": 11.299999982118607,
+          "p95": 11.299999982118607,
+          "p99": 11.299999982118607
         },
         "skippedInference": 0,
-        "initialMs": 46.39999999990687,
-        "warmupMs": 4263.700000000186,
+        "skippedMasks": 0,
+        "initialMs": 70.90000000596046,
+        "warmupMs": 5287.5999999940395,
         "effect": 5,
         "width": 1280,
         "height": 720,
-        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "gpuName": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
         "programs": 2,
-        "textures": 5,
+        "textures": 7,
         "profile": "Balanced",
         "reason": "Balanced selected",
         "handStatus": "Hand tracking off",
+        "scope": 0,
+        "backgroundEffect": 3,
+        "maskFresh": false,
+        "maskStatus": "Off",
+        "sourceWidth": 0,
+        "sourceHeight": 0,
         "effectAmount": 0.5,
-        "historyFrames": 0
+        "historyFrames": 0,
+        "recording": "idle",
+        "mirror": false,
+        "cover": false,
+        "trackingEnabled": true,
+        "sensitivity": 0.5,
+        "selectedProfile": 1,
+        "locked": true,
+        "strength": 1,
+        "transition": {
+          "style": -1,
+          "duration": 240,
+          "strength": 0.7,
+          "reducedFlash": true,
+          "eased": true
+        },
+        "playlist": {
+          "ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "shuffle": false
+        },
+        "detectionMode": 0,
+        "snapCount": 0,
+        "cooldown": 650,
+        "micState": "off",
+        "micMessage": "Microphone off",
+        "micLevel": 0,
+        "micSensitivity": 0.5
       }
     },
     {
@@ -410,11 +776,11 @@
       "id": 6,
       "stats": {
         "render": {
-          "count": 28,
-          "mean": 33.26428571428239,
-          "p50": 30.5,
-          "p95": 36.5,
-          "p99": 36.60000000009313
+          "count": 50,
+          "mean": 33.28199999988079,
+          "p50": 33.30000001192093,
+          "p95": 34.19999998807907,
+          "p99": 36.400000005960464
         },
         "source": {
           "count": 0,
@@ -423,22 +789,22 @@
           "p95": null,
           "p99": null
         },
-        "renderFps": 30.062271848832726,
+        "renderFps": 30.046271257844538,
         "sourceFps": null,
         "longFrameRatio": 0,
         "cpu": {
-          "count": 29,
-          "mean": 0.22413793108265462,
-          "p50": 0.20000000018626451,
-          "p95": 0.39999999990686774,
-          "p99": 0.39999999990686774
+          "count": 51,
+          "mean": 0.19215686297884174,
+          "p50": 0.19999998807907104,
+          "p95": 0.30000001192092896,
+          "p99": 1.199999988079071
         },
         "gpu": {
-          "count": 29,
-          "mean": 0.06426482758620689,
-          "p50": 0.064512,
-          "p95": 0.06656,
-          "p99": 0.068608
+          "count": 51,
+          "mean": 2.4760678039215684,
+          "p50": 2.338177,
+          "p95": 3.486822,
+          "p99": 3.524583
         },
         "hand": {
           "count": 0,
@@ -447,27 +813,88 @@
           "p95": null,
           "p99": null
         },
+        "segmentation": {
+          "count": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
         "latency": {
           "count": 1,
-          "mean": 3.400000000372529,
-          "p50": 3.400000000372529,
-          "p95": 3.400000000372529,
-          "p99": 3.400000000372529
+          "mean": 9.200000017881393,
+          "p50": 9.200000017881393,
+          "p95": 9.200000017881393,
+          "p99": 9.200000017881393
         },
         "skippedInference": 0,
-        "initialMs": 46.39999999990687,
-        "warmupMs": 4263.700000000186,
+        "skippedMasks": 0,
+        "initialMs": 70.90000000596046,
+        "warmupMs": 5287.5999999940395,
         "effect": 6,
         "width": 1280,
         "height": 720,
-        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "gpuName": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
         "programs": 2,
-        "textures": 5,
+        "textures": 7,
         "profile": "Balanced",
         "reason": "Balanced selected",
         "handStatus": "Hand tracking off",
+        "scope": 0,
+        "backgroundEffect": 3,
+        "maskFresh": false,
+        "maskStatus": "Off",
+        "sourceWidth": 0,
+        "sourceHeight": 0,
         "effectAmount": 0.5,
-        "historyFrames": 0
+        "historyFrames": 0,
+        "recording": "idle",
+        "mirror": false,
+        "cover": false,
+        "trackingEnabled": true,
+        "sensitivity": 0.5,
+        "selectedProfile": 1,
+        "locked": true,
+        "strength": 1,
+        "transition": {
+          "style": -1,
+          "duration": 240,
+          "strength": 0.7,
+          "reducedFlash": true,
+          "eased": true
+        },
+        "playlist": {
+          "ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "shuffle": false
+        },
+        "detectionMode": 0,
+        "snapCount": 0,
+        "cooldown": 650,
+        "micState": "off",
+        "micMessage": "Microphone off",
+        "micLevel": 0,
+        "micSensitivity": 0.5
       }
     },
     {
@@ -475,11 +902,11 @@
       "id": 7,
       "stats": {
         "render": {
-          "count": 28,
-          "mean": 33.12142857142525,
-          "p50": 30.5,
-          "p95": 36.60000000009313,
-          "p99": 36.89999999990687
+          "count": 49,
+          "mean": 33.31020408199758,
+          "p50": 33.30000001192093,
+          "p95": 34.400000005960464,
+          "p99": 34.80000001192093
         },
         "source": {
           "count": 0,
@@ -488,22 +915,22 @@
           "p95": null,
           "p99": null
         },
-        "renderFps": 30.19193444037396,
+        "renderFps": 30.02083078021271,
         "sourceFps": null,
         "longFrameRatio": 0,
         "cpu": {
-          "count": 29,
-          "mean": 0.23793103449560446,
-          "p50": 0.20000000018626451,
-          "p95": 0.39999999990686774,
-          "p99": 0.39999999990686774
+          "count": 50,
+          "mean": 0.16599999666213988,
+          "p50": 0.19999998807907104,
+          "p95": 0.30000001192092896,
+          "p99": 0.30000001192092896
         },
         "gpu": {
-          "count": 29,
-          "mean": 0.06666593103448278,
-          "p50": 0.06656,
-          "p95": 0.068608,
-          "p99": 0.073728
+          "count": 50,
+          "mean": 2.3761141000000006,
+          "p50": 2.258593,
+          "p95": 3.095,
+          "p99": 3.123697
         },
         "hand": {
           "count": 0,
@@ -512,27 +939,88 @@
           "p95": null,
           "p99": null
         },
+        "segmentation": {
+          "count": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
         "latency": {
           "count": 1,
-          "mean": 9.600000000093132,
-          "p50": 9.600000000093132,
-          "p95": 9.600000000093132,
-          "p99": 9.600000000093132
+          "mean": 26.299999982118607,
+          "p50": 26.299999982118607,
+          "p95": 26.299999982118607,
+          "p99": 26.299999982118607
         },
         "skippedInference": 0,
-        "initialMs": 46.39999999990687,
-        "warmupMs": 4263.700000000186,
+        "skippedMasks": 0,
+        "initialMs": 70.90000000596046,
+        "warmupMs": 5287.5999999940395,
         "effect": 7,
         "width": 1280,
         "height": 720,
-        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "gpuName": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
         "programs": 2,
-        "textures": 5,
+        "textures": 7,
         "profile": "Balanced",
         "reason": "Balanced selected",
         "handStatus": "Hand tracking off",
+        "scope": 0,
+        "backgroundEffect": 3,
+        "maskFresh": false,
+        "maskStatus": "Off",
+        "sourceWidth": 0,
+        "sourceHeight": 0,
         "effectAmount": 0.5,
-        "historyFrames": 0
+        "historyFrames": 0,
+        "recording": "idle",
+        "mirror": false,
+        "cover": false,
+        "trackingEnabled": true,
+        "sensitivity": 0.5,
+        "selectedProfile": 1,
+        "locked": true,
+        "strength": 1,
+        "transition": {
+          "style": -1,
+          "duration": 240,
+          "strength": 0.7,
+          "reducedFlash": true,
+          "eased": true
+        },
+        "playlist": {
+          "ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "shuffle": false
+        },
+        "detectionMode": 0,
+        "snapCount": 0,
+        "cooldown": 650,
+        "micState": "off",
+        "micMessage": "Microphone off",
+        "micLevel": 0,
+        "micSensitivity": 0.5
       }
     },
     {
@@ -540,11 +1028,11 @@
       "id": 8,
       "stats": {
         "render": {
-          "count": 28,
-          "mean": 33.33571428572759,
-          "p50": 31.600000000093132,
-          "p95": 36.700000000186265,
-          "p99": 37
+          "count": 51,
+          "mean": 36.582352941527084,
+          "p50": 33.30000001192093,
+          "p95": 34.69999998807907,
+          "p99": 221.2999999821186
         },
         "source": {
           "count": 0,
@@ -553,22 +1041,22 @@
           "p95": null,
           "p99": null
         },
-        "renderFps": 29.997857295895464,
+        "renderFps": 27.335584498853624,
         "sourceFps": null,
-        "longFrameRatio": 0,
+        "longFrameRatio": 0.0196078431372549,
         "cpu": {
-          "count": 29,
-          "mean": 0.19310344821484438,
-          "p50": 0.19999999972060323,
-          "p95": 0.39999999990686774,
-          "p99": 0.5
+          "count": 52,
+          "mean": 0.1788461529291593,
+          "p50": 0.19999998807907104,
+          "p95": 0.30000001192092896,
+          "p99": 0.800000011920929
         },
         "gpu": {
-          "count": 29,
-          "mean": 0.19148800000000005,
-          "p50": 0.195584,
-          "p95": 0.198656,
-          "p99": 0.201728
+          "count": 52,
+          "mean": 5.30310053846154,
+          "p50": 5.626875,
+          "p95": 6.5325,
+          "p99": 6.571822
         },
         "hand": {
           "count": 0,
@@ -577,27 +1065,88 @@
           "p95": null,
           "p99": null
         },
+        "segmentation": {
+          "count": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
         "latency": {
           "count": 1,
-          "mean": 5.7999999998137355,
-          "p50": 5.7999999998137355,
-          "p95": 5.7999999998137355,
-          "p99": 5.7999999998137355
+          "mean": 26.19999998807907,
+          "p50": 26.19999998807907,
+          "p95": 26.19999998807907,
+          "p99": 26.19999998807907
         },
         "skippedInference": 0,
-        "initialMs": 46.39999999990687,
-        "warmupMs": 4263.700000000186,
+        "skippedMasks": 0,
+        "initialMs": 70.90000000596046,
+        "warmupMs": 5287.5999999940395,
         "effect": 8,
         "width": 1280,
         "height": 720,
-        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "gpuName": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
         "programs": 2,
-        "textures": 5,
+        "textures": 7,
         "profile": "Balanced",
         "reason": "Balanced selected",
         "handStatus": "Hand tracking off",
+        "scope": 0,
+        "backgroundEffect": 3,
+        "maskFresh": false,
+        "maskStatus": "Off",
+        "sourceWidth": 0,
+        "sourceHeight": 0,
         "effectAmount": 0.5,
-        "historyFrames": 0
+        "historyFrames": 0,
+        "recording": "idle",
+        "mirror": false,
+        "cover": false,
+        "trackingEnabled": true,
+        "sensitivity": 0.5,
+        "selectedProfile": 1,
+        "locked": true,
+        "strength": 1,
+        "transition": {
+          "style": -1,
+          "duration": 240,
+          "strength": 0.7,
+          "reducedFlash": true,
+          "eased": true
+        },
+        "playlist": {
+          "ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "shuffle": false
+        },
+        "detectionMode": 0,
+        "snapCount": 0,
+        "cooldown": 650,
+        "micState": "off",
+        "micMessage": "Microphone off",
+        "micLevel": 0,
+        "micSensitivity": 0.5
       }
     },
     {
@@ -605,11 +1154,11 @@
       "id": 9,
       "stats": {
         "render": {
-          "count": 28,
-          "mean": 33.246428571441875,
-          "p50": 30.899999999906868,
-          "p95": 36.799999999813735,
-          "p99": 37.8000000002794
+          "count": 48,
+          "mean": 33.32499999987582,
+          "p50": 33.29999998211861,
+          "p95": 34.69999998807907,
+          "p99": 35
         },
         "source": {
           "count": 0,
@@ -618,22 +1167,22 @@
           "p95": null,
           "p99": null
         },
-        "renderFps": 30.07841873454592,
+        "renderFps": 30.007501875580683,
         "sourceFps": null,
         "longFrameRatio": 0,
         "cpu": {
-          "count": 29,
-          "mean": 0.21034482757336107,
-          "p50": 0.20000000018626451,
-          "p95": 0.3000000002793968,
+          "count": 49,
+          "mean": 0.14285714285714285,
+          "p50": 0.09999999403953552,
+          "p95": 0.30000001192092896,
           "p99": 0.5
         },
         "gpu": {
-          "count": 29,
-          "mean": 0.21959503448275863,
-          "p50": 0.22016,
-          "p95": 0.223232,
-          "p99": 0.22528
+          "count": 49,
+          "mean": 6.363299938775511,
+          "p50": 6.235416,
+          "p95": 7.464531,
+          "p99": 7.49
         },
         "hand": {
           "count": 0,
@@ -642,27 +1191,88 @@
           "p95": null,
           "p99": null
         },
+        "segmentation": {
+          "count": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
         "latency": {
           "count": 1,
-          "mean": 10.199999999720603,
-          "p50": 10.199999999720603,
-          "p95": 10.199999999720603,
-          "p99": 10.199999999720603
+          "mean": 27.200000017881393,
+          "p50": 27.200000017881393,
+          "p95": 27.200000017881393,
+          "p99": 27.200000017881393
         },
         "skippedInference": 0,
-        "initialMs": 46.39999999990687,
-        "warmupMs": 4263.700000000186,
+        "skippedMasks": 0,
+        "initialMs": 70.90000000596046,
+        "warmupMs": 5287.5999999940395,
         "effect": 9,
         "width": 1280,
         "height": 720,
-        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "gpuName": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
         "programs": 2,
-        "textures": 5,
+        "textures": 7,
         "profile": "Balanced",
         "reason": "Balanced selected",
         "handStatus": "Hand tracking off",
+        "scope": 0,
+        "backgroundEffect": 3,
+        "maskFresh": false,
+        "maskStatus": "Off",
+        "sourceWidth": 0,
+        "sourceHeight": 0,
         "effectAmount": 0.5,
-        "historyFrames": 0
+        "historyFrames": 0,
+        "recording": "idle",
+        "mirror": false,
+        "cover": false,
+        "trackingEnabled": true,
+        "sensitivity": 0.5,
+        "selectedProfile": 1,
+        "locked": true,
+        "strength": 1,
+        "transition": {
+          "style": -1,
+          "duration": 240,
+          "strength": 0.7,
+          "reducedFlash": true,
+          "eased": true
+        },
+        "playlist": {
+          "ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "shuffle": false
+        },
+        "detectionMode": 0,
+        "snapCount": 0,
+        "cooldown": 650,
+        "micState": "off",
+        "micMessage": "Microphone off",
+        "micLevel": 0,
+        "micSensitivity": 0.5
       }
     },
     {
@@ -670,11 +1280,11 @@
       "id": 10,
       "stats": {
         "render": {
-          "count": 28,
-          "mean": 33.32142857142857,
-          "p50": 32.700000000186265,
-          "p95": 36.5,
-          "p99": 37.39999999990687
+          "count": 50,
+          "mean": 33.27,
+          "p50": 33.30000001192093,
+          "p95": 34,
+          "p99": 34.5
         },
         "source": {
           "count": 0,
@@ -683,22 +1293,22 @@
           "p95": null,
           "p99": null
         },
-        "renderFps": 30.010718113612008,
+        "renderFps": 30.057108506161704,
         "sourceFps": null,
         "longFrameRatio": 0,
         "cpu": {
-          "count": 29,
-          "mean": 0.3000000000224802,
-          "p50": 0.2999999998137355,
-          "p95": 0.7000000001862645,
-          "p99": 0.7000000001862645
+          "count": 51,
+          "mean": 0.23725490009083466,
+          "p50": 0.19999998807907104,
+          "p95": 0.5,
+          "p99": 0.699999988079071
         },
         "gpu": {
-          "count": 29,
-          "mean": 0.21122648275862066,
-          "p50": 0.205824,
-          "p95": 0.231424,
-          "p99": 0.24064
+          "count": 51,
+          "mean": 6.384938294117646,
+          "p50": 6.578281,
+          "p95": 8.065208,
+          "p99": 8.509062
         },
         "hand": {
           "count": 0,
@@ -707,27 +1317,88 @@
           "p95": null,
           "p99": null
         },
+        "segmentation": {
+          "count": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
         "latency": {
           "count": 1,
-          "mean": 3.7000000001862645,
-          "p50": 3.7000000001862645,
-          "p95": 3.7000000001862645,
-          "p99": 3.7000000001862645
+          "mean": 6.0999999940395355,
+          "p50": 6.0999999940395355,
+          "p95": 6.0999999940395355,
+          "p99": 6.0999999940395355
         },
         "skippedInference": 0,
-        "initialMs": 46.39999999990687,
-        "warmupMs": 4263.700000000186,
+        "skippedMasks": 0,
+        "initialMs": 70.90000000596046,
+        "warmupMs": 5287.5999999940395,
         "effect": 10,
         "width": 1280,
         "height": 720,
-        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "gpuName": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
         "programs": 2,
-        "textures": 5,
+        "textures": 7,
         "profile": "Balanced",
         "reason": "Balanced selected",
         "handStatus": "Hand tracking off",
+        "scope": 0,
+        "backgroundEffect": 3,
+        "maskFresh": false,
+        "maskStatus": "Off",
+        "sourceWidth": 0,
+        "sourceHeight": 0,
         "effectAmount": 0.5,
-        "historyFrames": 2
+        "historyFrames": 2,
+        "recording": "idle",
+        "mirror": false,
+        "cover": false,
+        "trackingEnabled": true,
+        "sensitivity": 0.5,
+        "selectedProfile": 1,
+        "locked": true,
+        "strength": 1,
+        "transition": {
+          "style": -1,
+          "duration": 240,
+          "strength": 0.7,
+          "reducedFlash": true,
+          "eased": true
+        },
+        "playlist": {
+          "ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "shuffle": false
+        },
+        "detectionMode": 0,
+        "snapCount": 0,
+        "cooldown": 650,
+        "micState": "off",
+        "micMessage": "Microphone off",
+        "micLevel": 0,
+        "micSensitivity": 0.5
       }
     },
     {
@@ -735,11 +1406,11 @@
       "id": 11,
       "stats": {
         "render": {
-          "count": 28,
-          "mean": 33.53928571428904,
-          "p50": 34.700000000186265,
-          "p95": 36.5,
-          "p99": 36.700000000186265
+          "count": 49,
+          "mean": 33.314285714407355,
+          "p50": 33.30000001192093,
+          "p95": 33.70000001788139,
+          "p99": 33.80000001192093
         },
         "source": {
           "count": 0,
@@ -748,22 +1419,22 @@
           "p95": null,
           "p99": null
         },
-        "renderFps": 29.81578106697606,
+        "renderFps": 30.01715265855249,
         "sourceFps": null,
         "longFrameRatio": 0,
         "cpu": {
-          "count": 29,
-          "mean": 0.19655172411223937,
-          "p50": 0.19999999972060323,
-          "p95": 0.2999999998137355,
-          "p99": 1
+          "count": 50,
+          "mean": 0.1680000001192093,
+          "p50": 0.19999998807907104,
+          "p95": 0.30000001192092896,
+          "p99": 0.30000001192092896
         },
         "gpu": {
-          "count": 29,
-          "mean": 0.20557682758620685,
-          "p50": 0.205824,
-          "p95": 0.207872,
-          "p99": 0.208896
+          "count": 50,
+          "mean": 5.73615786,
+          "p50": 5.913437,
+          "p95": 6.203437,
+          "p99": 6.217552
         },
         "hand": {
           "count": 0,
@@ -772,27 +1443,88 @@
           "p95": null,
           "p99": null
         },
+        "segmentation": {
+          "count": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
         "latency": {
           "count": 1,
-          "mean": 4,
-          "p50": 4,
-          "p95": 4,
-          "p99": 4
+          "mean": 11.599999994039536,
+          "p50": 11.599999994039536,
+          "p95": 11.599999994039536,
+          "p99": 11.599999994039536
         },
         "skippedInference": 0,
-        "initialMs": 46.39999999990687,
-        "warmupMs": 4263.700000000186,
+        "skippedMasks": 0,
+        "initialMs": 70.90000000596046,
+        "warmupMs": 5287.5999999940395,
         "effect": 11,
         "width": 1280,
         "height": 720,
-        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "gpuName": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
         "programs": 2,
-        "textures": 5,
+        "textures": 7,
         "profile": "Balanced",
         "reason": "Balanced selected",
         "handStatus": "Hand tracking off",
+        "scope": 0,
+        "backgroundEffect": 3,
+        "maskFresh": false,
+        "maskStatus": "Off",
+        "sourceWidth": 0,
+        "sourceHeight": 0,
         "effectAmount": 0.5,
-        "historyFrames": 2
+        "historyFrames": 2,
+        "recording": "idle",
+        "mirror": false,
+        "cover": false,
+        "trackingEnabled": true,
+        "sensitivity": 0.5,
+        "selectedProfile": 1,
+        "locked": true,
+        "strength": 1,
+        "transition": {
+          "style": -1,
+          "duration": 240,
+          "strength": 0.7,
+          "reducedFlash": true,
+          "eased": true
+        },
+        "playlist": {
+          "ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "shuffle": false
+        },
+        "detectionMode": 0,
+        "snapCount": 0,
+        "cooldown": 650,
+        "micState": "off",
+        "micMessage": "Microphone off",
+        "micLevel": 0,
+        "micSensitivity": 0.5
       }
     },
     {
@@ -800,11 +1532,11 @@
       "id": 12,
       "stats": {
         "render": {
-          "count": 28,
-          "mean": 33.34285714286047,
-          "p50": 31,
-          "p95": 36.40000000037253,
-          "p99": 36.5
+          "count": 49,
+          "mean": 33.197959183430186,
+          "p50": 33.30000001192093,
+          "p95": 33.80000001192093,
+          "p99": 35.099999994039536
         },
         "source": {
           "count": 0,
@@ -813,22 +1545,22 @@
           "p95": null,
           "p99": null
         },
-        "renderFps": 29.991431019705665,
+        "renderFps": 30.122333558959294,
         "sourceFps": null,
         "longFrameRatio": 0,
         "cpu": {
-          "count": 29,
-          "mean": 0.1482758620625426,
-          "p50": 0.19999999972060323,
-          "p95": 0.20000000018626451,
-          "p99": 0.20000000018626451
+          "count": 50,
+          "mean": 0.17199999928474427,
+          "p50": 0.19999998807907104,
+          "p95": 0.30000001192092896,
+          "p99": 0.30000001192092896
         },
         "gpu": {
-          "count": 29,
-          "mean": 0.20469406896551717,
-          "p50": 0.2048,
-          "p95": 0.207872,
-          "p99": 0.20992
+          "count": 50,
+          "mean": 3.26427976,
+          "p50": 3.048906,
+          "p95": 5.095781,
+          "p99": 7.036666
         },
         "hand": {
           "count": 0,
@@ -837,27 +1569,88 @@
           "p95": null,
           "p99": null
         },
+        "segmentation": {
+          "count": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
         "latency": {
           "count": 1,
-          "mean": 8.199999999720603,
-          "p50": 8.199999999720603,
-          "p95": 8.199999999720603,
-          "p99": 8.199999999720603
+          "mean": 32,
+          "p50": 32,
+          "p95": 32,
+          "p99": 32
         },
         "skippedInference": 0,
-        "initialMs": 46.39999999990687,
-        "warmupMs": 4263.700000000186,
+        "skippedMasks": 0,
+        "initialMs": 70.90000000596046,
+        "warmupMs": 5287.5999999940395,
         "effect": 12,
         "width": 1280,
         "height": 720,
-        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "gpuName": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
         "programs": 2,
-        "textures": 5,
+        "textures": 7,
         "profile": "Balanced",
         "reason": "Balanced selected",
         "handStatus": "Hand tracking off",
+        "scope": 0,
+        "backgroundEffect": 3,
+        "maskFresh": false,
+        "maskStatus": "Off",
+        "sourceWidth": 0,
+        "sourceHeight": 0,
         "effectAmount": 0.5,
-        "historyFrames": 2
+        "historyFrames": 2,
+        "recording": "idle",
+        "mirror": false,
+        "cover": false,
+        "trackingEnabled": true,
+        "sensitivity": 0.5,
+        "selectedProfile": 1,
+        "locked": true,
+        "strength": 1,
+        "transition": {
+          "style": -1,
+          "duration": 240,
+          "strength": 0.7,
+          "reducedFlash": true,
+          "eased": true
+        },
+        "playlist": {
+          "ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "shuffle": false
+        },
+        "detectionMode": 0,
+        "snapCount": 0,
+        "cooldown": 650,
+        "micState": "off",
+        "micMessage": "Microphone off",
+        "micLevel": 0,
+        "micSensitivity": 0.5
       }
     },
     {
@@ -865,11 +1658,11 @@
       "id": 13,
       "stats": {
         "render": {
-          "count": 28,
-          "mean": 33.15000000000665,
-          "p50": 30.899999999906868,
-          "p95": 36.89999999990687,
-          "p99": 37.5
+          "count": 49,
+          "mean": 33.297959183551825,
+          "p50": 33.29999998211861,
+          "p95": 34.19999998807907,
+          "p99": 34.5
         },
         "source": {
           "count": 0,
@@ -878,22 +1671,22 @@
           "p95": null,
           "p99": null
         },
-        "renderFps": 30.165912518847644,
+        "renderFps": 30.03187055661866,
         "sourceFps": null,
         "longFrameRatio": 0,
         "cpu": {
-          "count": 29,
-          "mean": 0.17931034486612368,
-          "p50": 0.10000000009313226,
-          "p95": 0.39999999990686774,
-          "p99": 0.5
+          "count": 50,
+          "mean": 0.16000000298023223,
+          "p50": 0.19999998807907104,
+          "p95": 0.30000001192092896,
+          "p99": 0.4000000059604645
         },
         "gpu": {
-          "count": 29,
-          "mean": 0.24604248275862073,
-          "p50": 0.24576,
-          "p95": 0.256,
-          "p99": 0.256
+          "count": 50,
+          "mean": 2.85982666,
+          "p50": 2.9075,
+          "p95": 3.81375,
+          "p99": 4.920989
         },
         "hand": {
           "count": 0,
@@ -902,27 +1695,88 @@
           "p95": null,
           "p99": null
         },
+        "segmentation": {
+          "count": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
         "latency": {
           "count": 1,
-          "mean": 13.5,
-          "p50": 13.5,
-          "p95": 13.5,
-          "p99": 13.5
+          "mean": 28.599999994039536,
+          "p50": 28.599999994039536,
+          "p95": 28.599999994039536,
+          "p99": 28.599999994039536
         },
         "skippedInference": 0,
-        "initialMs": 46.39999999990687,
-        "warmupMs": 4263.700000000186,
+        "skippedMasks": 0,
+        "initialMs": 70.90000000596046,
+        "warmupMs": 5287.5999999940395,
         "effect": 13,
         "width": 1280,
         "height": 720,
-        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "gpuName": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
         "programs": 2,
-        "textures": 5,
+        "textures": 7,
         "profile": "Balanced",
         "reason": "Balanced selected",
         "handStatus": "Hand tracking off",
+        "scope": 0,
+        "backgroundEffect": 3,
+        "maskFresh": false,
+        "maskStatus": "Off",
+        "sourceWidth": 0,
+        "sourceHeight": 0,
         "effectAmount": 0.5,
-        "historyFrames": 2
+        "historyFrames": 2,
+        "recording": "idle",
+        "mirror": false,
+        "cover": false,
+        "trackingEnabled": true,
+        "sensitivity": 0.5,
+        "selectedProfile": 1,
+        "locked": true,
+        "strength": 1,
+        "transition": {
+          "style": -1,
+          "duration": 240,
+          "strength": 0.7,
+          "reducedFlash": true,
+          "eased": true
+        },
+        "playlist": {
+          "ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "shuffle": false
+        },
+        "detectionMode": 0,
+        "snapCount": 0,
+        "cooldown": 650,
+        "micState": "off",
+        "micMessage": "Microphone off",
+        "micLevel": 0,
+        "micSensitivity": 0.5
       }
     },
     {
@@ -930,11 +1784,11 @@
       "id": 14,
       "stats": {
         "render": {
-          "count": 28,
-          "mean": 33.33571428571096,
-          "p50": 30.90000000037253,
-          "p95": 36.799999999813735,
-          "p99": 37.89999999990687
+          "count": 50,
+          "mean": 33.24,
+          "p50": 33.30000001192093,
+          "p95": 33.900000005960464,
+          "p99": 35.099999994039536
         },
         "source": {
           "count": 0,
@@ -943,22 +1797,22 @@
           "p95": null,
           "p99": null
         },
-        "renderFps": 29.997857295910432,
+        "renderFps": 30.084235860409144,
         "sourceFps": null,
         "longFrameRatio": 0,
         "cpu": {
-          "count": 29,
-          "mean": 0.14827586214282903,
-          "p50": 0.10000000009313226,
-          "p95": 0.3000000002793968,
-          "p99": 0.40000000037252903
+          "count": 51,
+          "mean": 0.15490196148554483,
+          "p50": 0.19999998807907104,
+          "p95": 0.29999998211860657,
+          "p99": 0.4000000059604645
         },
         "gpu": {
-          "count": 29,
-          "mean": 0.24311172413793108,
-          "p50": 0.241664,
-          "p95": 0.248832,
-          "p99": 0.254976
+          "count": 51,
+          "mean": 6.810040411764706,
+          "p50": 6.89026,
+          "p95": 7.723541,
+          "p99": 7.742552
         },
         "hand": {
           "count": 0,
@@ -967,27 +1821,88 @@
           "p95": null,
           "p99": null
         },
+        "segmentation": {
+          "count": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
         "latency": {
           "count": 1,
-          "mean": 11.899999999906868,
-          "p50": 11.899999999906868,
-          "p95": 11.899999999906868,
-          "p99": 11.899999999906868
+          "mean": 9.100000023841858,
+          "p50": 9.100000023841858,
+          "p95": 9.100000023841858,
+          "p99": 9.100000023841858
         },
         "skippedInference": 0,
-        "initialMs": 46.39999999990687,
-        "warmupMs": 4263.700000000186,
+        "skippedMasks": 0,
+        "initialMs": 70.90000000596046,
+        "warmupMs": 5287.5999999940395,
         "effect": 14,
         "width": 1280,
         "height": 720,
-        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "gpuName": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
         "programs": 2,
-        "textures": 5,
+        "textures": 7,
         "profile": "Balanced",
         "reason": "Balanced selected",
         "handStatus": "Hand tracking off",
+        "scope": 0,
+        "backgroundEffect": 3,
+        "maskFresh": false,
+        "maskStatus": "Off",
+        "sourceWidth": 0,
+        "sourceHeight": 0,
         "effectAmount": 0.5,
-        "historyFrames": 2
+        "historyFrames": 2,
+        "recording": "idle",
+        "mirror": false,
+        "cover": false,
+        "trackingEnabled": true,
+        "sensitivity": 0.5,
+        "selectedProfile": 1,
+        "locked": true,
+        "strength": 1,
+        "transition": {
+          "style": -1,
+          "duration": 240,
+          "strength": 0.7,
+          "reducedFlash": true,
+          "eased": true
+        },
+        "playlist": {
+          "ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "shuffle": false
+        },
+        "detectionMode": 0,
+        "snapCount": 0,
+        "cooldown": 650,
+        "micState": "off",
+        "micMessage": "Microphone off",
+        "micLevel": 0,
+        "micSensitivity": 0.5
       }
     },
     {
@@ -995,11 +1910,11 @@
       "id": 15,
       "stats": {
         "render": {
-          "count": 28,
-          "mean": 33.332142857136205,
-          "p50": 32.09999999962747,
-          "p95": 36.799999999813735,
-          "p99": 37.6999999997206
+          "count": 49,
+          "mean": 33.304081632774704,
+          "p50": 33.30000001192093,
+          "p95": 35.099999994039536,
+          "p99": 37.599999994039536
         },
         "source": {
           "count": 0,
@@ -1008,22 +1923,22 @@
           "p95": null,
           "p99": null
         },
-        "renderFps": 30.00107146684409,
+        "renderFps": 30.026349653668134,
         "sourceFps": null,
         "longFrameRatio": 0,
         "cpu": {
-          "count": 29,
-          "mean": 0.19310344824695896,
-          "p50": 0.19999999972060323,
-          "p95": 0.3000000002793968,
-          "p99": 0.3000000002793968
+          "count": 50,
+          "mean": 0.21400000095367433,
+          "p50": 0.20000001788139343,
+          "p95": 0.4000000059604645,
+          "p99": 0.5
         },
         "gpu": {
-          "count": 29,
-          "mean": 0.28311834482758613,
-          "p50": 0.279552,
-          "p95": 0.300032,
-          "p99": 0.301056
+          "count": 50,
+          "mean": 7.426397460000003,
+          "p50": 7.879427,
+          "p95": 9.531093,
+          "p99": 9.893802
         },
         "hand": {
           "count": 0,
@@ -1032,27 +1947,88 @@
           "p95": null,
           "p99": null
         },
+        "segmentation": {
+          "count": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
         "latency": {
           "count": 1,
-          "mean": 16.200000000186265,
-          "p50": 16.200000000186265,
-          "p95": 16.200000000186265,
-          "p99": 16.200000000186265
+          "mean": 23.599999994039536,
+          "p50": 23.599999994039536,
+          "p95": 23.599999994039536,
+          "p99": 23.599999994039536
         },
         "skippedInference": 0,
-        "initialMs": 46.39999999990687,
-        "warmupMs": 4263.700000000186,
+        "skippedMasks": 0,
+        "initialMs": 70.90000000596046,
+        "warmupMs": 5287.5999999940395,
         "effect": 15,
         "width": 1280,
         "height": 720,
-        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "gpuName": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
         "programs": 2,
-        "textures": 5,
+        "textures": 7,
         "profile": "Balanced",
         "reason": "Balanced selected",
         "handStatus": "Hand tracking off",
+        "scope": 0,
+        "backgroundEffect": 3,
+        "maskFresh": false,
+        "maskStatus": "Off",
+        "sourceWidth": 0,
+        "sourceHeight": 0,
         "effectAmount": 0.5,
-        "historyFrames": 2
+        "historyFrames": 2,
+        "recording": "idle",
+        "mirror": false,
+        "cover": false,
+        "trackingEnabled": true,
+        "sensitivity": 0.5,
+        "selectedProfile": 1,
+        "locked": true,
+        "strength": 1,
+        "transition": {
+          "style": -1,
+          "duration": 240,
+          "strength": 0.7,
+          "reducedFlash": true,
+          "eased": true
+        },
+        "playlist": {
+          "ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "shuffle": false
+        },
+        "detectionMode": 0,
+        "snapCount": 0,
+        "cooldown": 650,
+        "micState": "off",
+        "micMessage": "Microphone off",
+        "micLevel": 0,
+        "micSensitivity": 0.5
       }
     },
     {
@@ -1060,11 +2036,11 @@
       "id": 16,
       "stats": {
         "render": {
-          "count": 28,
-          "mean": 33.30714285714618,
-          "p50": 30.699999999720603,
-          "p95": 36.700000000186265,
-          "p99": 36.90000000037253
+          "count": 49,
+          "mean": 33.33877551008244,
+          "p50": 33.39999997615814,
+          "p95": 34.5,
+          "p99": 40.5
         },
         "source": {
           "count": 0,
@@ -1073,22 +2049,22 @@
           "p95": null,
           "p99": null
         },
-        "renderFps": 30.023589963539788,
+        "renderFps": 29.995102840462035,
         "sourceFps": null,
         "longFrameRatio": 0,
         "cpu": {
-          "count": 29,
-          "mean": 0.10000000001284583,
-          "p50": 0.10000000009313226,
-          "p95": 0.20000000018626451,
-          "p99": 0.20000000018626451
+          "count": 50,
+          "mean": 0.2280000013113022,
+          "p50": 0.20000001788139343,
+          "p95": 0.4000000059604645,
+          "p99": 0.5
         },
         "gpu": {
-          "count": 29,
-          "mean": 0.22340855172413795,
-          "p50": 0.221184,
-          "p95": 0.226304,
-          "p99": 0.2816
+          "count": 50,
+          "mean": 3.6493567599999994,
+          "p50": 3.269427,
+          "p95": 5.080572,
+          "p99": 6.052343
         },
         "hand": {
           "count": 0,
@@ -1097,27 +2073,88 @@
           "p95": null,
           "p99": null
         },
+        "segmentation": {
+          "count": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
         "latency": {
           "count": 1,
-          "mean": 21.799999999813735,
-          "p50": 21.799999999813735,
-          "p95": 21.799999999813735,
-          "p99": 21.799999999813735
+          "mean": 21.19999998807907,
+          "p50": 21.19999998807907,
+          "p95": 21.19999998807907,
+          "p99": 21.19999998807907
         },
         "skippedInference": 0,
-        "initialMs": 46.39999999990687,
-        "warmupMs": 4263.700000000186,
+        "skippedMasks": 0,
+        "initialMs": 70.90000000596046,
+        "warmupMs": 5287.5999999940395,
         "effect": 16,
         "width": 1280,
         "height": 720,
-        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "gpuName": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
         "programs": 2,
-        "textures": 5,
+        "textures": 7,
         "profile": "Balanced",
         "reason": "Balanced selected",
         "handStatus": "Hand tracking off",
+        "scope": 0,
+        "backgroundEffect": 3,
+        "maskFresh": false,
+        "maskStatus": "Off",
+        "sourceWidth": 0,
+        "sourceHeight": 0,
         "effectAmount": 0.5,
-        "historyFrames": 2
+        "historyFrames": 2,
+        "recording": "idle",
+        "mirror": false,
+        "cover": false,
+        "trackingEnabled": true,
+        "sensitivity": 0.5,
+        "selectedProfile": 1,
+        "locked": true,
+        "strength": 1,
+        "transition": {
+          "style": -1,
+          "duration": 240,
+          "strength": 0.7,
+          "reducedFlash": true,
+          "eased": true
+        },
+        "playlist": {
+          "ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "shuffle": false
+        },
+        "detectionMode": 0,
+        "snapCount": 0,
+        "cooldown": 650,
+        "micState": "off",
+        "micMessage": "Microphone off",
+        "micLevel": 0,
+        "micSensitivity": 0.5
       }
     },
     {
@@ -1125,11 +2162,11 @@
       "id": 17,
       "stats": {
         "render": {
-          "count": 27,
-          "mean": 33.448148148151596,
-          "p50": 36.1999999997206,
-          "p95": 36.799999999813735,
-          "p99": 36.89999999990687
+          "count": 48,
+          "mean": 33.66458333345751,
+          "p50": 33.30000001192093,
+          "p95": 34.69999998807907,
+          "p99": 49.69999998807907
         },
         "source": {
           "count": 0,
@@ -1138,22 +2175,22 @@
           "p95": null,
           "p99": null
         },
-        "renderFps": 29.897021370830714,
+        "renderFps": 29.704808465760845,
         "sourceFps": null,
         "longFrameRatio": 0,
         "cpu": {
-          "count": 28,
-          "mean": 0.157142857139531,
-          "p50": 0.10000000009313226,
-          "p95": 0.2999999998137355,
-          "p99": 0.2999999998137355
+          "count": 49,
+          "mean": 0.1673469373158046,
+          "p50": 0.19999998807907104,
+          "p95": 0.29999998211860657,
+          "p99": 0.4000000059604645
         },
         "gpu": {
-          "count": 28,
-          "mean": 0.23976228571428573,
-          "p50": 0.242688,
-          "p95": 0.246784,
-          "p99": 0.248832
+          "count": 49,
+          "mean": 5.2805501020408165,
+          "p50": 5.920156,
+          "p95": 6.92552,
+          "p99": 8.288697
         },
         "hand": {
           "count": 0,
@@ -1162,27 +2199,88 @@
           "p95": null,
           "p99": null
         },
+        "segmentation": {
+          "count": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
         "latency": {
           "count": 1,
-          "mean": 21.899999999906868,
-          "p50": 21.899999999906868,
-          "p95": 21.899999999906868,
-          "p99": 21.899999999906868
+          "mean": 9.200000017881393,
+          "p50": 9.200000017881393,
+          "p95": 9.200000017881393,
+          "p99": 9.200000017881393
         },
         "skippedInference": 0,
-        "initialMs": 46.39999999990687,
-        "warmupMs": 4263.700000000186,
+        "skippedMasks": 0,
+        "initialMs": 70.90000000596046,
+        "warmupMs": 5287.5999999940395,
         "effect": 17,
         "width": 1280,
         "height": 720,
-        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "gpuName": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
         "programs": 2,
-        "textures": 5,
+        "textures": 7,
         "profile": "Balanced",
         "reason": "Balanced selected",
         "handStatus": "Hand tracking off",
+        "scope": 0,
+        "backgroundEffect": 3,
+        "maskFresh": false,
+        "maskStatus": "Off",
+        "sourceWidth": 0,
+        "sourceHeight": 0,
         "effectAmount": 0.5,
-        "historyFrames": 2
+        "historyFrames": 2,
+        "recording": "idle",
+        "mirror": false,
+        "cover": false,
+        "trackingEnabled": true,
+        "sensitivity": 0.5,
+        "selectedProfile": 1,
+        "locked": true,
+        "strength": 1,
+        "transition": {
+          "style": -1,
+          "duration": 240,
+          "strength": 0.7,
+          "reducedFlash": true,
+          "eased": true
+        },
+        "playlist": {
+          "ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "shuffle": false
+        },
+        "detectionMode": 0,
+        "snapCount": 0,
+        "cooldown": 650,
+        "micState": "off",
+        "micMessage": "Microphone off",
+        "micLevel": 0,
+        "micSensitivity": 0.5
       }
     },
     {
@@ -1190,11 +2288,11 @@
       "id": 18,
       "stats": {
         "render": {
-          "count": 27,
-          "mean": 33.43333333334023,
-          "p50": 36,
-          "p95": 36.60000000009313,
-          "p99": 36.6999999997206
+          "count": 49,
+          "mean": 33.30612244897959,
+          "p50": 33.29999998211861,
+          "p95": 34.599999994039536,
+          "p99": 35
         },
         "source": {
           "count": 0,
@@ -1203,22 +2301,22 @@
           "p95": null,
           "p99": null
         },
-        "renderFps": 29.910269192416564,
+        "renderFps": 30.024509803921568,
         "sourceFps": null,
         "longFrameRatio": 0,
         "cpu": {
-          "count": 28,
-          "mean": 0.13571428570763341,
-          "p50": 0.10000000009313226,
-          "p95": 0.2999999998137355,
-          "p99": 0.3000000002793968
+          "count": 50,
+          "mean": 0.17599999964237212,
+          "p50": 0.10000002384185791,
+          "p95": 0.4000000059604645,
+          "p99": 0.4000000059604645
         },
         "gpu": {
-          "count": 28,
-          "mean": 0.1794194285714285,
-          "p50": 0.1792,
-          "p95": 0.18432,
-          "p99": 0.192512
+          "count": 50,
+          "mean": 2.5511162199999995,
+          "p50": 2.269322,
+          "p95": 5.116614,
+          "p99": 5.701822
         },
         "hand": {
           "count": 0,
@@ -1227,27 +2325,88 @@
           "p95": null,
           "p99": null
         },
+        "segmentation": {
+          "count": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
         "latency": {
           "count": 1,
-          "mean": 35.89999999990687,
-          "p50": 35.89999999990687,
-          "p95": 35.89999999990687,
-          "p99": 35.89999999990687
+          "mean": 28.299999982118607,
+          "p50": 28.299999982118607,
+          "p95": 28.299999982118607,
+          "p99": 28.299999982118607
         },
         "skippedInference": 0,
-        "initialMs": 46.39999999990687,
-        "warmupMs": 4263.700000000186,
+        "skippedMasks": 0,
+        "initialMs": 70.90000000596046,
+        "warmupMs": 5287.5999999940395,
         "effect": 18,
         "width": 1280,
         "height": 720,
-        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "gpuName": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
         "programs": 2,
-        "textures": 5,
+        "textures": 7,
         "profile": "Balanced",
         "reason": "Balanced selected",
         "handStatus": "Hand tracking off",
+        "scope": 0,
+        "backgroundEffect": 3,
+        "maskFresh": false,
+        "maskStatus": "Off",
+        "sourceWidth": 0,
+        "sourceHeight": 0,
         "effectAmount": 0.5,
-        "historyFrames": 2
+        "historyFrames": 2,
+        "recording": "idle",
+        "mirror": false,
+        "cover": false,
+        "trackingEnabled": true,
+        "sensitivity": 0.5,
+        "selectedProfile": 1,
+        "locked": true,
+        "strength": 1,
+        "transition": {
+          "style": -1,
+          "duration": 240,
+          "strength": 0.7,
+          "reducedFlash": true,
+          "eased": true
+        },
+        "playlist": {
+          "ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "shuffle": false
+        },
+        "detectionMode": 0,
+        "snapCount": 0,
+        "cooldown": 650,
+        "micState": "off",
+        "micMessage": "Microphone off",
+        "micLevel": 0,
+        "micSensitivity": 0.5
       }
     },
     {
@@ -1255,11 +2414,11 @@
       "id": 19,
       "stats": {
         "render": {
-          "count": 28,
-          "mean": 33.34285714284384,
-          "p50": 30.799999999813735,
-          "p95": 36.700000000186265,
-          "p99": 37.39999999990687
+          "count": 48,
+          "mean": 33.31875000024835,
+          "p50": 33.30000001192093,
+          "p95": 34.60000002384186,
+          "p99": 34.79999998211861
         },
         "source": {
           "count": 0,
@@ -1268,22 +2427,22 @@
           "p95": null,
           "p99": null
         },
-        "renderFps": 29.99143101972062,
+        "renderFps": 30.013130744477095,
         "sourceFps": null,
         "longFrameRatio": 0,
         "cpu": {
-          "count": 29,
-          "mean": 0.1413793103801536,
-          "p50": 0.10000000009313226,
-          "p95": 0.20000000018626451,
-          "p99": 0.20000000018626451
+          "count": 49,
+          "mean": 0.13673469485068807,
+          "p50": 0.10000002384185791,
+          "p95": 0.29999998211860657,
+          "p99": 0.30000001192092896
         },
         "gpu": {
-          "count": 29,
-          "mean": 0.20109241379310341,
-          "p50": 0.190464,
-          "p95": 0.24576,
-          "p99": 0.24576
+          "count": 49,
+          "mean": 4.07877506122449,
+          "p50": 3.462656,
+          "p95": 7.07776,
+          "p99": 7.125677
         },
         "hand": {
           "count": 0,
@@ -1292,27 +2451,88 @@
           "p95": null,
           "p99": null
         },
+        "segmentation": {
+          "count": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
         "latency": {
           "count": 1,
-          "mean": 4.2000000001862645,
-          "p50": 4.2000000001862645,
-          "p95": 4.2000000001862645,
-          "p99": 4.2000000001862645
+          "mean": 11.300000011920929,
+          "p50": 11.300000011920929,
+          "p95": 11.300000011920929,
+          "p99": 11.300000011920929
         },
         "skippedInference": 0,
-        "initialMs": 46.39999999990687,
-        "warmupMs": 4263.700000000186,
+        "skippedMasks": 0,
+        "initialMs": 70.90000000596046,
+        "warmupMs": 5287.5999999940395,
         "effect": 19,
         "width": 1280,
         "height": 720,
-        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "gpuName": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
         "programs": 2,
-        "textures": 5,
+        "textures": 7,
         "profile": "Balanced",
         "reason": "Balanced selected",
         "handStatus": "Hand tracking off",
+        "scope": 0,
+        "backgroundEffect": 3,
+        "maskFresh": false,
+        "maskStatus": "Off",
+        "sourceWidth": 0,
+        "sourceHeight": 0,
         "effectAmount": 0.5,
-        "historyFrames": 2
+        "historyFrames": 2,
+        "recording": "idle",
+        "mirror": false,
+        "cover": false,
+        "trackingEnabled": true,
+        "sensitivity": 0.5,
+        "selectedProfile": 1,
+        "locked": true,
+        "strength": 1,
+        "transition": {
+          "style": -1,
+          "duration": 240,
+          "strength": 0.7,
+          "reducedFlash": true,
+          "eased": true
+        },
+        "playlist": {
+          "ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "shuffle": false
+        },
+        "detectionMode": 0,
+        "snapCount": 0,
+        "cooldown": 650,
+        "micState": "off",
+        "micMessage": "Microphone off",
+        "micLevel": 0,
+        "micSensitivity": 0.5
       }
     },
     {
@@ -1320,11 +2540,11 @@
       "id": 20,
       "stats": {
         "render": {
-          "count": 28,
-          "mean": 33.339285714285715,
-          "p50": 31.5,
-          "p95": 36.5,
-          "p99": 36.6999999997206
+          "count": 50,
+          "mean": 33.32399999976158,
+          "p50": 33.29999998211861,
+          "p95": 34.19999998807907,
+          "p99": 34.400000005960464
         },
         "source": {
           "count": 0,
@@ -1333,22 +2553,22 @@
           "p95": null,
           "p99": null
         },
-        "renderFps": 29.994643813604714,
+        "renderFps": 30.00840235287344,
         "sourceFps": null,
         "longFrameRatio": 0,
         "cpu": {
-          "count": 29,
-          "mean": 0.1206896551724138,
-          "p50": 0.10000000009313226,
-          "p95": 0.3000000002793968,
-          "p99": 0.39999999990686774
+          "count": 51,
+          "mean": 0.12941176517336977,
+          "p50": 0.09999999403953552,
+          "p95": 0.20000001788139343,
+          "p99": 0.30000001192092896
         },
         "gpu": {
-          "count": 29,
-          "mean": 0.2742554482758621,
-          "p50": 0.275456,
-          "p95": 0.277504,
-          "p99": 0.277504
+          "count": 51,
+          "mean": 8.226988941176472,
+          "p50": 8.08901,
+          "p95": 9.26651,
+          "p99": 9.297083
         },
         "hand": {
           "count": 0,
@@ -1357,37 +2577,98 @@
           "p95": null,
           "p99": null
         },
+        "segmentation": {
+          "count": 0,
+          "mean": null,
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
         "latency": {
           "count": 1,
-          "mean": 8.600000000093132,
-          "p50": 8.600000000093132,
-          "p95": 8.600000000093132,
-          "p99": 8.600000000093132
+          "mean": 10.099999994039536,
+          "p50": 10.099999994039536,
+          "p95": 10.099999994039536,
+          "p99": 10.099999994039536
         },
         "skippedInference": 0,
-        "initialMs": 46.39999999990687,
-        "warmupMs": 4263.700000000186,
+        "skippedMasks": 0,
+        "initialMs": 70.90000000596046,
+        "warmupMs": 5287.5999999940395,
         "effect": 20,
         "width": 1280,
         "height": 720,
-        "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "gpuName": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
         "programs": 2,
-        "textures": 5,
+        "textures": 7,
         "profile": "Balanced",
         "reason": "Balanced selected",
         "handStatus": "Hand tracking off",
+        "scope": 0,
+        "backgroundEffect": 3,
+        "maskFresh": false,
+        "maskStatus": "Off",
+        "sourceWidth": 0,
+        "sourceHeight": 0,
         "effectAmount": 0.5,
-        "historyFrames": 2
+        "historyFrames": 2,
+        "recording": "idle",
+        "mirror": false,
+        "cover": false,
+        "trackingEnabled": true,
+        "sensitivity": 0.5,
+        "selectedProfile": 1,
+        "locked": true,
+        "strength": 1,
+        "transition": {
+          "style": -1,
+          "duration": 240,
+          "strength": 0.7,
+          "reducedFlash": true,
+          "eased": true
+        },
+        "playlist": {
+          "ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20
+          ],
+          "shuffle": false
+        },
+        "detectionMode": 0,
+        "snapCount": 0,
+        "cooldown": 650,
+        "micState": "off",
+        "micMessage": "Microphone off",
+        "micLevel": 0,
+        "micSensitivity": 0.5
       }
     }
   ],
   "stress": {
     "render": {
-      "count": 121,
-      "mean": 33.360330578513164,
-      "p50": 31.100000000093132,
-      "p95": 37.39999999990687,
-      "p99": 40.3000000002794
+      "count": 123,
+      "mean": 33.85447154490928,
+      "p50": 33.30000001192093,
+      "p95": 34.5,
+      "p99": 39.5
     },
     "source": {
       "count": 0,
@@ -1396,22 +2677,22 @@
       "p95": null,
       "p99": null
     },
-    "renderFps": 29.97572214239638,
+    "renderFps": 29.5381955282764,
     "sourceFps": null,
-    "longFrameRatio": 0.008264462809917356,
+    "longFrameRatio": 0.008130081300813009,
     "cpu": {
-      "count": 122,
-      "mean": 0.1459016393694538,
-      "p50": 0.10000000009313226,
-      "p95": 0.2999999998137355,
-      "p99": 0.39999999990686774
+      "count": 124,
+      "mean": 0.14354838791393465,
+      "p50": 0.10000002384185791,
+      "p95": 0.29999998211860657,
+      "p99": 0.4000000059604645
     },
     "gpu": {
-      "count": 121,
-      "mean": 0.17674578512396694,
-      "p50": 0.21504,
-      "p95": 0.27648,
-      "p99": 0.300032
+      "count": 123,
+      "mean": 4.438457821138213,
+      "p50": 3.915156,
+      "p95": 8.028229,
+      "p99": 9.215104
     },
     "hand": {
       "count": 0,
@@ -1420,29 +2701,97 @@
       "p95": null,
       "p99": null
     },
+    "segmentation": {
+      "count": 0,
+      "mean": null,
+      "p50": null,
+      "p95": null,
+      "p99": null
+    },
     "latency": {
-      "count": 42,
-      "mean": 16.611904761909198,
-      "p50": 14.199999999720603,
-      "p95": 30.399999999906868,
-      "p99": 37.6999999997206
+      "count": 41,
+      "mean": 17.456097562138627,
+      "p50": 16.69999998807907,
+      "p95": 22.700000017881393,
+      "p99": 31.69999998807907
     },
     "skippedInference": 0,
-    "initialMs": 46.39999999990687,
-    "warmupMs": 4263.700000000186,
+    "skippedMasks": 0,
+    "initialMs": 70.90000000596046,
+    "warmupMs": 5287.5999999940395,
     "effect": 20,
     "width": 1280,
     "height": 720,
-    "gpuName": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Laptop GPU (0x00002520) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "gpuName": "ANGLE (Intel, Intel(R) UHD Graphics (0x000046A3) Direct3D11 vs_5_0 ps_5_0, D3D11)",
     "programs": 2,
-    "textures": 5,
+    "textures": 7,
     "profile": "Balanced",
     "reason": "Balanced selected",
     "handStatus": "Hand tracking off",
+    "scope": 0,
+    "backgroundEffect": 3,
+    "maskFresh": false,
+    "maskStatus": "Off",
+    "sourceWidth": 0,
+    "sourceHeight": 0,
     "effectAmount": 0.5,
-    "historyFrames": 1
+    "historyFrames": 1,
+    "recording": "idle",
+    "mirror": false,
+    "cover": false,
+    "trackingEnabled": true,
+    "sensitivity": 0.5,
+    "selectedProfile": 1,
+    "locked": true,
+    "strength": 1,
+    "transition": {
+      "style": -1,
+      "duration": 240,
+      "strength": 0.7,
+      "reducedFlash": true,
+      "eased": true
+    },
+    "playlist": {
+      "ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "shuffle": false
+    },
+    "detectionMode": 0,
+    "snapCount": 0,
+    "cooldown": 650,
+    "micState": "off",
+    "micMessage": "Microphone off",
+    "micLevel": 0,
+    "micSensitivity": 0.5
   },
   "errors": [],
-  "comparison": "Comparable baseline",
+  "startups": [
+    {
+      "initialMs": 70.90000000596046,
+      "warmupMs": 5287.5999999940395
+    }
+  ],
+  "confirmations": [],
+  "comparison": "No compatible baseline",
   "regression": []
 }

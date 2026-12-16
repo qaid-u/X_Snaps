@@ -1,14 +1,23 @@
 const { app, BrowserWindow, clipboard, ipcMain, Menu, net, protocol, session } = require('electron')
+const { execFile } = require('node:child_process')
 const { resolve, dirname, sep } = require('node:path')
 const { pathToFileURL } = require('node:url')
+const { promisify } = require('node:util')
 
 const origin = 'snap://studio'
 const outputTitle = 'SNAP//REALITY — OBS OUTPUT'
-const root = resolve(dirname(__dirname), 'dist')
+const studioUrl = origin + '/index.html'
+const project = dirname(__dirname)
+const development = !app.isPackaged && process.argv.includes('--snap-dev')
+const devRoot = slot => resolve(project, '.local', 'electron-dev', slot)
+let devSlot = 'a'
+let root = development ? devRoot(devSlot) : resolve(project, 'dist')
+let rebuilding = false
 let output
 let control
 let state = null
 let sequence = 0
+let handPreview = false
 
 protocol.registerSchemesAsPrivileged([{
   scheme: 'snap',
@@ -22,7 +31,7 @@ function windowFor(role, options) {
     backgroundColor: '#000000',
     webPreferences: {
       preload: resolve(__dirname, 'preload.cjs'),
-      additionalArguments: [`--snap-${role}`],
+      additionalArguments: development && role === 'control' ? ['--snap-control', '--snap-dev-controls'] : [`--snap-${role}`],
       contextIsolation: true,
       nodeIntegration: false,
       sandbox: true,
@@ -33,7 +42,7 @@ function windowFor(role, options) {
   win.webContents.on('will-navigate', event => event.preventDefault())
   win.on('page-title-updated', event => event.preventDefault())
   win.once('ready-to-show', () => win.show())
-  win.loadURL(origin + '/index.html').catch(error => console.error('Could not load the studio:', error))
+  win.loadURL(studioUrl).catch(error => console.error('Could not load the studio:', error))
   return win
 }
 
@@ -44,7 +53,11 @@ function showControl() {
     return
   }
   control = windowFor('control', { width: 760, height: 770, minWidth: 520, minHeight: 550, title: 'SNAP//REALITY' })
-  control.on('closed', () => { control = null })
+  control.on('closed', () => {
+    control = null
+    if (handPreview && output) output.webContents.send('snap:apply', { action: 'hand-preview', value: false }, ++sequence)
+    handPreview = false
+  })
 }
 
 function createWindows() {
@@ -52,6 +65,8 @@ function createWindows() {
   output.setAspectRatio(16 / 9)
   output.on('closed', () => {
     output = null
+    handPreview = false
+    control?.webContents.send('snap:hand', null)
     state = { ready: false, playable: false, available: false, camera: 'demo', devices: [], status: 'Output closed. Restart SNAP//REALITY to reopen it.' }
     control?.webContents.send('snap:state', state)
   })
@@ -60,7 +75,39 @@ function createWindows() {
 
 function from(event, win) {
   return !!win && !win.isDestroyed() && event.sender === win.webContents &&
-    event.senderFrame === win.webContents.mainFrame && event.senderFrame.url === origin + '/index.html'
+    event.senderFrame === win.webContents.mainFrame && event.senderFrame.url === studioUrl
+}
+
+async function rebuildStudio(event) {
+  if (!development || !from(event, control)) return 'Rebuilding is available from the local test launcher.'
+  if (rebuilding) return 'A rebuild is already running.'
+  const recording = () => state?.metrics?.recording && state.metrics.recording !== 'idle'
+  if (recording()) return 'Stop and save your recording before reloading.'
+  const node = process.env.npm_node_execpath
+  if (!node) return 'Launch with npm run electron:dev to enable rebuilding.'
+  const next = devSlot === 'a' ? 'b' : 'a'
+  rebuilding = true
+  try {
+    const { stdout, stderr } = await promisify(execFile)(node, [resolve(project, 'scripts', 'build-electron-dev.mjs'), next],
+      { cwd: project, windowsHide: true })
+    if (stdout) console.log(stdout)
+    if (stderr) console.error(stderr)
+    if (recording()) return 'Build complete. Stop and save your recording before reloading.'
+    const windows = [output, control].filter(win => win && !win.isDestroyed())
+    state = null
+    handPreview = false
+    devSlot = next
+    root = devRoot(next)
+    for (const win of windows) {
+      win.loadURL(studioUrl).catch(error => console.error('Could not reload the studio:', error))
+    }
+    return null
+  } catch (error) {
+    console.error(error.stderr || error.message)
+    return 'Build failed. The current app is still running. See the terminal for details.'
+  } finally {
+    rebuilding = false
+  }
 }
 
 function accepted(command) {
@@ -74,7 +121,7 @@ function accepted(command) {
     case 'profile': return [0, 1, 2].includes(command.level) && typeof command.locked === 'boolean'
     case 'strength': case 'amount': case 'sensitivity': case 'mic-sensitivity':
       return Number.isFinite(command.value) && command.value >= 0 && command.value <= 1
-    case 'mirror': case 'cover': case 'tracking': return typeof command.value === 'boolean'
+    case 'mirror': case 'cover': case 'tracking': case 'hand-preview': return typeof command.value === 'boolean'
     case 'rotation': {
       const value = command.value
       return value && Array.isArray(value.ids) && value.ids.length > 0 && value.ids.length <= 21 &&
@@ -101,11 +148,12 @@ app.whenReady().then(() => {
     if (!target.startsWith(root + sep)) return new Response(null, { status: 404 })
     const response = await net.fetch(pathToFileURL(target).href).catch(() => new Response(null, { status: 404 }))
     const headers = new Headers(response.headers)
+    if (development) headers.set('Cache-Control', 'no-store')
     headers.set('Content-Security-Policy', "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; style-src 'self'; img-src 'self' data: blob:; object-src 'none'; base-uri 'none'; frame-ancestors 'none'")
     return new Response(response.body, { status: response.status, headers })
   })
   const localOutput = (contents, url) => !!output && !output.isDestroyed() &&
-    contents === output.webContents && (url === origin || url === origin + '/' || url === origin + '/index.html')
+    contents === output.webContents && (url === origin || url === origin + '/' || url === studioUrl)
   const isInput = type => type === 'audio' || type === 'video'
   session.defaultSession.setPermissionCheckHandler((contents, permission, requestingOrigin, details) =>
     localOutput(contents, requestingOrigin) && permission === 'media' && isInput(details.mediaType))
@@ -118,14 +166,19 @@ app.whenReady().then(() => {
     state = payload
     control?.webContents.send('snap:state', state)
   })
+  ipcMain.on('snap:hand', (event, payload) => {
+    if (handPreview && from(event, output)) control?.webContents.send('snap:hand', payload)
+  })
   ipcMain.handle('snap:command', (event, command) => {
     if (!from(event, control) || !output || !accepted(command)) return false
     const mediaCommand = command.action === 'start' || command.action === 'stop'
     if (!(mediaCommand ? state?.playable : state?.ready)) return false
+    if (command.action === 'hand-preview') handPreview = command.value
     output.webContents.send('snap:apply', command, ++sequence)
     return true
   })
   ipcMain.handle('snap:read', event => from(event, control) ? state : null)
+  if (development) ipcMain.handle('snap:rebuild', rebuildStudio)
   ipcMain.handle('snap:controls', event => { if (from(event, output)) showControl() })
   ipcMain.handle('snap:show', event => {
     if (from(event, control) && output) { output.show(); output.focus() }

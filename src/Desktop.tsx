@@ -5,6 +5,8 @@ import { EffectCatalog } from './EffectCatalog'
 import { ScopeControls } from './ScopeControls'
 import { CaptureControls, OBSGuide } from './CaptureControls'
 import { DetectionControls } from './DetectionControls'
+import { handPreviewInterval, HandVisualization, HandVisualizationToggle } from './HandVisualization'
+import type { HandPreview } from './HandVisualization'
 import { RotationControls, TransitionControls } from './RotationControls'
 import { profiles } from './performance'
 import type { Command, DesktopState } from './desktop-protocol'
@@ -65,6 +67,7 @@ export function DesktopOutput() {
       }
       publish()
     }
+    let handTimer: ReturnType<typeof setInterval> | undefined
     const receive = bridge.onCommand((command, seq) => {
       if (seq <= lastSequence || (!ready && command.action !== 'start' && command.action !== 'stop')) return
       lastSequence = seq
@@ -82,6 +85,19 @@ export function DesktopOutput() {
         case 'mirror': instance.setMirror(command.value); break
         case 'cover': instance.cover = command.value; break
         case 'tracking': instance.setTracking(command.value); break
+        case 'hand-preview': {
+          clearInterval(handTimer)
+          handTimer = undefined
+          if (command.value) {
+            let hadHand = false
+            handTimer = setInterval(() => {
+              const preview = instance.handPreview()
+              if (preview || hadHand) bridge.publishHand(preview)
+              hadHand = !!preview
+            }, handPreviewInterval)
+          }
+          break
+        }
         case 'strength': instance.setStrength(command.value); break
         case 'amount': instance.setAmount(command.value); break
         case 'scope': instance.setScope(command.value); break
@@ -120,6 +136,7 @@ export function DesktopOutput() {
     return () => {
       active = false
       clearInterval(timer)
+      clearInterval(handTimer)
       receive()
       window.removeEventListener('keydown', key)
       window.removeEventListener('pagehide', release)
@@ -136,6 +153,10 @@ export function DesktopOutput() {
 export function DesktopControl() {
   const [state, setState] = useState<DesktopState | null>(null)
   const [device, setDevice] = useState('')
+  const [showHand, setShowHand] = useState(false)
+  const [hand, setHand] = useState<HandPreview>(null)
+  const [rebuildStatus, setRebuildStatus] = useState('')
+  const [rebuilding, setRebuilding] = useState(false)
   const bridge = window.snapDesktop?.role === 'control' ? window.snapDesktop : null
 
   useEffect(() => {
@@ -145,6 +166,16 @@ export function DesktopControl() {
     return unsubscribe
   }, [bridge])
 
+  useEffect(() => {
+    if (!showHand || !bridge) return
+    const unsubscribe = bridge.onHand(setHand)
+    void bridge.command({ action: 'hand-preview', value: true }).then(accepted => { if (!accepted) setShowHand(false) })
+    return () => {
+      unsubscribe()
+      void bridge.command({ action: 'hand-preview', value: false })
+    }
+  }, [bridge, showHand])
+
   const run = (command: Command) => { void bridge?.command(command) }
   const usable = !!state?.available && state.ready
   const live = state?.camera === 'live'
@@ -153,10 +184,28 @@ export function DesktopControl() {
   const profile = metrics?.selectedProfile ?? 1
   const locked = metrics?.locked ?? false
 
+  async function rebuild() {
+    if (!bridge?.rebuild) return
+    setRebuilding(true)
+    setRebuildStatus('Building the latest local changes…')
+    try {
+      const error = await bridge.rebuild()
+      if (error) setRebuildStatus(error)
+    } catch {
+      setRebuildStatus('Could not request a rebuild. Check the terminal.')
+    } finally {
+      setRebuilding(false)
+    }
+  }
+
   return <main className="desktop-control">
     <header>
       <div className="brand"><span className="mark">✦</span> SNAP<span className="slashes">//</span>REALITY</div>
-      <button type="button" onClick={() => { void bridge?.showOutput() }} disabled={!state?.available}>Show OBS output</button>
+      <div className="transport">
+        {bridge?.rebuild && <button type="button" disabled={rebuilding || (!!metrics?.recording && metrics.recording !== 'idle')}
+          onClick={() => { void rebuild() }}>Rebuild local app</button>}
+        <button type="button" onClick={() => { void bridge?.showOutput() }} disabled={!state?.available}>Show OBS output</button>
+      </div>
     </header>
     <div className="desktop-grid">
       <EffectCatalog selected={metrics?.effect} disabled={!usable} choose={value => run({ action: 'effect', value })}>
@@ -180,6 +229,8 @@ export function DesktopControl() {
         <label>Sensitivity<input type="range" min="0" max="1" step=".05" defaultValue={metrics?.sensitivity ?? .5}
           onChange={event => run({ action: 'sensitivity', value: event.target.valueAsNumber })} /></label>
         <p className="stats">{metrics?.handStatus}</p>
+        <HandVisualizationToggle enabled={showHand} disabled={!usable} change={value => { setHand(null); setShowHand(value) }} />
+        {showHand && <HandVisualization preview={hand} />}
         <DetectionControls metrics={metrics} mode={value => run({ action: 'detection', value })}
           mic={() => run({ action: 'mic' })} sensitivity={value => run({ action: 'mic-sensitivity', value })}
           cooldown={value => run({ action: 'cooldown', value })} />
@@ -217,7 +268,7 @@ export function DesktopControl() {
         </div>
       </aside>
     </div>
-    <footer><span role="status">{state?.status ?? 'Opening OBS output…'}</span>
+    <footer><span role="status">{rebuildStatus || state?.status || 'Opening OBS output…'}</span>
       <span className="hint">Ctrl+Shift+O in the output reopens controls</span></footer>
   </main>
 }

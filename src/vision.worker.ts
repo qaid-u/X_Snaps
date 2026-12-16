@@ -27,7 +27,8 @@ self.addEventListener('message', async ({ data }: MessageEvent<VisionRequest>) =
       const category = result.handedness[0]?.[0]
       reply({
         type: 'hand', at: data.at, inferenceMs: performance.now() - started,
-        hand: hand && category ? { side: category.categoryName, score: category.score, points: hand } : null,
+        hand: hand ? { side: category?.categoryName ?? '', score: category?.score ?? 0, points: hand,
+          aspect: data.bitmap.width / data.bitmap.height } : null,
       })
     } else if (model instanceof ImageSegmenter) {
       const started = performance.now()

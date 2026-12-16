@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- Added an installable PWA demo with offline scene playback and Vercel preview configuration.
+
+- Refined the snap detector for camera aspect ratio, fast palmward releases, brief handedness changes, and tracking jumps.
+- Added an optional hand detection preview with thumb and middle fingertips, gesture phase, and snap confirmation.
+- Added a local Windows test launcher and an in-app rebuild that reuses the OBS output window.
+
 ## Windows studio 0.1.0 — 2026-11-12
 
 - Added a React/Three.js browser studio and portable Electron app with a dedicated OBS capture window, one webcam owner, and keyboard controls.

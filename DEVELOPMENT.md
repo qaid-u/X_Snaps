@@ -1,5 +1,9 @@
 # SNAP//REALITY development log
 
+## 2026-12-16 — PWA preview
+
+The installable web demo passed the complete validation gate and an offline production-build test. A second performance smoke passed against a matching Intel/Chrome baseline. The prior NVIDIA results are retained separately. See [PWA validation](reports/iterations/12-pwa-preview.md) and [web demo instructions](docs/PWA_DEMO.md).
+
 ## 2026-11-12 — Windows OBS application audit
 
 Preserved the existing TouchDesigner project and its DEMO benchmark. Re-ran the native tests, fixed the lost microphone error detail, and passed 51 of 53 tests with two environment skips. See the [audit report](reports/iterations/00-native-audit.md).
@@ -21,6 +25,10 @@ Synthetic microphone opt-in and cleanup passed in Chrome and Electron. The audio
 The ten GPU transitions and local effect rotation passed browser pixel and persistence tests, the Electron integration test and the 720p smoke gate. See [transition and rotation results](reports/iterations/08-transitions-and-rotation.md).
 
 The final portable executable passed its synthetic camera and microphone test after a clean dependency install. The full 21-mode 720p benchmark recorded a 30.00 FPS median across mode averages and 30.7 ms p95 trigger-to-draw during the carousel. See [portable verification](reports/iterations/09-portable-verification.md) and [per-effect results](reports/performance/final-benchmark.md).
+
+The refined snap detector and optional hand preview passed synthetic landmark tests in Chrome and the packaged Windows integration test. The comparable rendering smoke passed. See [snap tracking and visualization results](reports/iterations/10-hand-detection-preview.md).
+
+The local Windows launcher now rebuilds source edits in place. The desktop integration test confirmed that the native OBS output window survives a successful rebuild. See [local test launcher results](reports/iterations/11-local-windows-testing.md).
 
 ## 2026-11-11 — Windows discovery and Stage 2 checkpoint
 

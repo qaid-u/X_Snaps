@@ -1,0 +1,14 @@
+.git
+.local
+.venv*
+.vercel
+node_modules
+release
+captures
+artifacts
+checkpoints
+*.toe
+assets/models
+test-results
+playwright-report
+reports/performance/run-*

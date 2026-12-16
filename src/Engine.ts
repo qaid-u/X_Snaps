@@ -406,6 +406,20 @@ export class Engine {
     this.camera.stop()
   }
 
+  handPreview() {
+    if (!this.cameraLive || !this.camera.active) return null
+    const hand = this.hands.preview()
+    if (!hand) return null
+    const { videoWidth, videoHeight } = this.camera.video
+    return {
+      ...hand,
+      sourceAspect: videoWidth / videoHeight,
+      mirror: this.uniforms.mirrored.value,
+      cover: this.cover,
+      confirmed: performance.now() - this.snappedAt < 480,
+    }
+  }
+
   snapshot() {
     const gl = this.renderer.getContext()
     const info = gl.getExtension('WEBGL_debug_renderer_info')

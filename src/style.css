@@ -32,6 +32,23 @@ h1, h2 { font-size: .8rem; color: #a8b7b9; margin: 0 0 1rem; }
 .controls select { min-width: 0; width: 100%; }
 .output { display: grid; place-items: center; min-width: 0; background: #07090b; padding: 1rem; }
 .output canvas { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: contain; }
+.output canvas, .output .hand-overlay { grid-area: 1 / 1; }
+.hand-visualization { position: relative; aspect-ratio: 16/9; min-width: 0; overflow: hidden; background: #10161a; border-radius: 6px; }
+.hand-overlay { width: 100%; background: transparent; pointer-events: none; }
+.output:fullscreen .hand-overlay { height: 100%; }
+.hand-visualization svg { width: 100%; height: 100%; }
+.hand-bones { stroke: #93ffe2; stroke-width: 4; stroke-linecap: round; }
+.hand-joint { fill: #dafff4; stroke: #10161a; stroke-width: 2; }
+.thumb-tip, .middle-tip { stroke: #10161a; stroke-width: 3; }
+.thumb-tip { fill: #ffcc67; }
+.middle-tip { fill: #ff83c4; }
+.hand-contact-line { stroke: #ffdd9d; stroke-width: 4; stroke-dasharray: 9 7; }
+.hand-visualization[data-phase="Armed"] .hand-contact-line,
+.hand-visualization[data-phase="Snap accepted"] .hand-contact-line { stroke: #91ffd5; stroke-dasharray: none; }
+.hand-readout { position: absolute; top: .35rem; left: .35rem; margin: 0; padding: .3rem .45rem; border-radius: 4px;
+  font-size: .75rem; background: #10161aeb; color: #e6f4f1; }
+.hand-readout span { display: block; }
+.hand-readout strong { color: #93ffe2; }
 .hint, [role="status"], .stats { color: #a8b7b9; font-size: .8rem; }
 .clean { display: block; }
 .clean .output, .output:fullscreen { position: fixed; inset: 0; padding: 0; background: #000; cursor: none; }

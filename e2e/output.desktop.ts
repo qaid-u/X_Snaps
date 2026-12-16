@@ -27,6 +27,7 @@ test('native output owns camera and renderer while controls can close and reopen
     const outputPage = windows.find(item => item.role === 'output')!.page
     const control = windows.find(item => item.role === 'control')!.page
     await expect(control.getByRole('status')).toHaveText('Demo ready', { timeout: 12000 })
+    await expect(control.getByRole('button', { name: 'Rebuild local app' })).toHaveCount(0)
     await expect(outputPage.locator('canvas')).toHaveCount(1)
     await expect(outputPage.getByRole('button')).toHaveCount(0)
     await expect(control.locator('canvas')).toHaveCount(0)
@@ -44,12 +45,27 @@ test('native output owns camera and renderer while controls can close and reopen
     }
     await control.getByRole('button', { name: 'Next effect' }).click()
     await expect(control.getByRole('button', { name: '01 2D / 3D Style' })).toHaveAttribute('aria-pressed', 'true')
+    await control.getByRole('checkbox', { name: 'Show hand detection' }).check()
+    const hand = control.getByLabel('Hand detection preview')
+    await expect(hand).toBeVisible()
+    await expect.poll(async () => {
+      await outputPage.evaluate(() => {
+        const bridge = window.snapDesktop
+        if (bridge?.role !== 'output') throw new Error('Missing output bridge')
+        bridge.publishHand({ points: Array.from({ length: 21 }, (_, index) => ({ x: .2 + index / 60, y: .5 })),
+          sourceAspect: 16 / 9, mirror: false, cover: false, phase: 'Armed', separation: .2, contact: .25, release: .38,
+          recentRelease: false, confirmed: false })
+      })
+      return hand.locator('circle').count()
+    }).toBe(21)
+    await expect(outputPage.getByLabel('Hand detection preview')).toHaveCount(0)
     await control.close()
     await expect(outputPage.locator('canvas')).toHaveCount(1)
     await outputPage.keyboard.press('Space')
     const reopened = app.waitForEvent('window', { timeout: 6000 })
     await outputPage.keyboard.press('Control+Shift+O')
     const newControl = await reopened
+    await expect(newControl.getByRole('checkbox', { name: 'Show hand detection' })).not.toBeChecked()
     await expect(newControl.getByRole('status')).toHaveText('Physical camera active')
     await expect(newControl.getByRole('button', { name: 'Stop camera' })).toBeVisible()
     await newControl.getByRole('button', { name: 'Save PNG' }).click()

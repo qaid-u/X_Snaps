@@ -5,6 +5,10 @@ export default ts.config(
   { ignores: ['dist/**', 'release/**', 'playwright-report/**', 'test-results/**', '.venv*/**', '.local/**', 'public/vision/**'] },
   { files: ['**/*.{js,mjs,cjs}'], ...js.configs.recommended },
   ...ts.configs.recommended,
+  { files: ['scripts/service-worker.js'], languageOptions: { globals: {
+    self: 'readonly', caches: 'readonly', fetch: 'readonly', URL: 'readonly',
+    __CORE_FILES__: 'readonly', __RUNTIME_FILES__: 'readonly',
+  } } },
   { files: ['public/audio/*.js'], languageOptions: { globals: {
     AudioWorkletProcessor: 'readonly', registerProcessor: 'readonly', currentTime: 'readonly',
   } } },

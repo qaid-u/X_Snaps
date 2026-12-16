@@ -12,5 +12,8 @@
 | [07](reports/iterations/07-audio-confirmation.md) | Opt-in microphone, audio confirmation and calibration controls |
 | [08](reports/iterations/08-transitions-and-rotation.md) | Ten transitions, editable rotation and saved numeric presets |
 | [09](reports/iterations/09-portable-verification.md) | Clean install, portable executable test and full per-effect benchmark |
+| [10](reports/iterations/10-hand-detection-preview.md) | Refined snap tracking and optional hand visualization |
+| [11](reports/iterations/11-local-windows-testing.md) | Local test launcher and rebuilding with the same OBS window |
+| [12](reports/iterations/12-pwa-preview.md) | Installable web demo, offline caching and Vercel preview |
 
 The [development log](DEVELOPMENT.md) includes native TouchDesigner results. Hardware acceptance for the Windows OBS app is tracked in [OBS setup](docs/OBS_SETUP.md).

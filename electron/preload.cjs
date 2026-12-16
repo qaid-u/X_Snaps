@@ -11,6 +11,7 @@ if (process.argv.includes('--snap-output')) {
     role: 'output',
     onCommand: callback => listen('snap:apply', callback),
     publish: state => ipcRenderer.send('snap:publish', state),
+    publishHand: preview => ipcRenderer.send('snap:hand', preview),
     showControls: () => ipcRenderer.invoke('snap:controls'),
   })
 } else {
@@ -19,7 +20,9 @@ if (process.argv.includes('--snap-output')) {
     command: command => ipcRenderer.invoke('snap:command', command),
     read: () => ipcRenderer.invoke('snap:read'),
     onState: callback => listen('snap:state', callback),
+    onHand: callback => listen('snap:hand', callback),
     showOutput: () => ipcRenderer.invoke('snap:show'),
     copyTitle: () => ipcRenderer.invoke('snap:copy-title'),
+    ...(process.argv.includes('--snap-dev-controls') && { rebuild: () => ipcRenderer.invoke('snap:rebuild') }),
   })
 }

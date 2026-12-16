@@ -1,0 +1,9 @@
+# 12 — Installable web preview
+
+2026-12-16. Added the PWA manifest, raster icons, optional install prompt, build-versioned service worker, and Vercel deployment configuration. The generated scene and effect library are cached for offline use. Vision assets are cached after successful requests. Devices remain opt-in.
+
+- `npm run build:web` provisioned both checksum-pinned models and generated the production PWA. `npm run validate` passed strict TypeScript, ESLint, 14 unit tests, production build, 11 Chrome integration tests, two Electron tests, the production PWA offline test and the performance smoke. Native Python validation passed 52 tests with one optional environment skip.
+- The production PWA test loaded the manifest and PNG icons, waited for service worker control, switched the browser offline, reloaded the scene, changed an effect and entered clean output. The test used no physical devices.
+- The environment now uses Chrome 158.0.8127.108 and Intel UHD Graphics through ANGLE Direct3D11 on Windows build 26300. The previous NVIDIA/Chrome baseline is retained as `baseline-nvidia-smoke.json`. Established a matching Intel baseline and ran a comparable second smoke. Carousel render rate was 30.02 FPS, frame interval p95 34.4 ms and accepted-trigger-to-draw p95 19.1 ms. The compatible regression gate passed. The first sample reported Radial Zoom Blur at 40.0 ms p95, with its confirmation retained in the raw report.
+- The web preview starts in generated DEMO mode and supports browser camera access. Native OS installation, physical snap accuracy, live webcam performance and OBS Virtual Camera remain **NOT VERIFIED**.
+- Vercel project `snap-reality-preview` was created in team `qaid-uqail`, with Node 24 and the static Vite output. Hosted verification and the final demo URL will be added after deployment.

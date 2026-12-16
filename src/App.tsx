@@ -1,12 +1,14 @@
-import { useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { Engine, outputTitle } from './Engine'
 import { effects } from './effects'
 import { EffectCatalog } from './EffectCatalog'
 import { ScopeControls } from './ScopeControls'
 import { CaptureControls, OBSGuide } from './CaptureControls'
 import { DetectionControls } from './DetectionControls'
+import { BrowserHandOverlay, HandVisualizationToggle } from './HandVisualization'
 import { RotationControls, TransitionControls } from './RotationControls'
 import { profiles } from './performance'
+import { PwaControls } from './PwaControls'
 
 const benchmark = import.meta.env.VITE_BENCHMARK === '1' && new URLSearchParams(location.search).has('benchmark')
 declare global {
@@ -33,9 +35,11 @@ export function App() {
   const [cover, setCover] = useState(false)
   const [strength, setStrength] = useState(1)
   const [tracking, setTracking] = useState(true)
+  const [showHand, setShowHand] = useState(false)
   const [sensitivity, setSensitivity] = useState(.5)
   const [scope, setScope] = useState(0)
   const [background, setBackground] = useState(3)
+  const readHand = useCallback(() => engine.current?.handPreview() ?? null, [])
 
   useEffect(() => {
     let active = true
@@ -138,6 +142,7 @@ export function App() {
     {!clean && <header>
       <div className="brand"><span className="mark">✦</span> SNAP<span className="slashes">//</span>REALITY</div>
       <div className="top-actions">
+        <PwaControls />
         <span className="source">{camera === 'live' ? 'WEBCAM' : 'DEMO'}</span>
         <button type="button" onClick={() => setDiagnostics(value => !value)}>Diagnostics</button>
         <button type="button" className="primary" disabled={!ready} onClick={() => setClean(true)}>Clean OBS output</button>
@@ -146,6 +151,7 @@ export function App() {
     {!clean && <EffectCatalog selected={effect} disabled={!ready} choose={id => { engine.current?.select(id) }} />}
     <section className="output" aria-label="Processed video">
       <canvas ref={canvas} aria-label="Processed video canvas" />
+      {!clean && showHand && <BrowserHandOverlay read={readHand} />}
     </section>
     {!clean && <aside className="controls" aria-label="Controls">
       <h2>Video input</h2>
@@ -171,6 +177,7 @@ export function App() {
         if (engine.current) engine.current.hands.sensitivity = event.target.valueAsNumber
       }} /></label>
       <p className="stats">{stats?.handStatus ?? 'Hand tracking off'}</p>
+      <HandVisualizationToggle enabled={showHand} change={setShowHand} />
       <DetectionControls metrics={stats} mode={value => engine.current?.setDetectionMode(value)}
         mic={() => engine.current?.toggleMic()} sensitivity={value => engine.current?.mic.setSensitivity(value)}
         cooldown={value => { if (engine.current) engine.current.hands.cooldown = value }} />

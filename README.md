@@ -76,6 +76,12 @@ npm run electron:dev
 
 Electron opens the control panel and **SNAP//REALITY — OBS OUTPUT**. The output starts with the animated DEMO. Select a physical webcam and click **Start camera**. Close the control panel while broadcasting, or use **Ctrl+Shift+O** in the output window to reopen it.
 
+### Test local changes
+
+After the one-time setup, double-click [TEST-SNAP-REALITY.cmd](TEST-SNAP-REALITY.cmd) in the project folder and keep its terminal open. Click **Rebuild local app** after an edit, then click **Start camera** again. A successful rebuild reloads the same native OBS output window. Save recordings before rebuilding. Changes to Electron main or preload scripts require closing both windows and relaunching.
+
+Under **Finger snaps**, enable **Show hand detection** for the 21 joints, thumb–middle-finger gap, gesture phase, and accepted-snap feedback. The Windows app shows the diagram in its control window. The browser overlays it on the studio preview.
+
 <details>
 <summary><b>OBS Virtual Camera setup</b></summary>
 
@@ -114,7 +120,7 @@ npm run perf:benchmark
 
 Automated checks use installed Google Chrome and a synthetic camera. The performance scripts emit JSON and Markdown in `reports/performance/` and check compatible baselines. Source-frame cadence, render cadence, and trigger-to-draw latency are separate measurements. See the [test commands and benchmark method](docs/WEB_TESTING.md) and [iteration reports](ITERATION_REPORT.md). The [720p per-effect benchmark](reports/performance/final-benchmark.md) records the measured DEMO workload and is backed by the [machine-readable baseline](reports/performance/baseline-full.json).
 
-Physical webcam, real snap recognition, OBS Window Capture, OBS Virtual Camera, and video-call output are **NOT VERIFIED**. The Windows build uses guided manual calibration and the system microphone. Automatic threshold fitting, a live landmark overlay, and a hardware release soak are open.
+Physical webcam, real snap recognition, OBS Window Capture, OBS Virtual Camera, and video-call output are **NOT VERIFIED**. The Windows build uses guided manual calibration and the system microphone. Automatic threshold fitting and a hardware release soak are open.
 
 See [development results](DEVELOPMENT.md), [architecture](docs/WEB_ARCHITECTURE.md), [licensing](LICENSE.md) and [third-party notices](LICENSE-THIRD-PARTY.md).
 

@@ -18,4 +18,5 @@ __pycache__/
 /public/vision/
 /reports/performance/run-*
 /release/
+/.vercel/
 /SnapReality.[0-9]*.toe

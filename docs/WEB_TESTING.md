@@ -9,6 +9,8 @@ npm run perf:benchmark
 
 The combined gate runs strict TypeScript, ESLint, Vitest, Vite production build, Chrome integration tests, the Electron window test and the per-effect smoke. Camera tests use Chromium's synthetic camera. Asset tests marked skipped require the pinned model files. Install the assets for a complete run.
 
+The gate also runs `npm run test:pwa` against the built website. It verifies the manifest and icons, service worker control, offline effect switching, and clean output. Set `SNAP_WEB_URL` to a deployed HTTPS URL to run the same checks against the hosted preview.
+
 The benchmark runs an animated procedural DEMO at locked Balanced 1280 × 720, 30 FPS, followed by a carousel stress run. It records machine, browser, GPU, fixture, profile, resolution and clock settings. It compares only matching workloads and uses the common effect IDs when the catalog changes. For a new environment, record a reviewed baseline with:
 
 ```powershell

@@ -1,12 +1,13 @@
 import type { Engine } from './Engine'
 import type { Playlist } from './playlist'
 import type { TransitionSettings } from './transition'
+import type { HandPreview } from './HandVisualization'
 
 export type Command =
   | { action: 'start'; device: string }
   | { action: 'stop' | 'next' | 'previous' | 'still' | 'record' | 'pause' | 'mic' | 'save-effects' }
   | { action: 'effect' | 'strength' | 'amount' | 'sensitivity' | 'scope' | 'background' | 'detection' | 'mic-sensitivity' | 'cooldown'; value: number }
-  | { action: 'mirror' | 'cover' | 'tracking'; value: boolean }
+  | { action: 'mirror' | 'cover' | 'tracking' | 'hand-preview'; value: boolean }
   | { action: 'profile'; level: number; locked: boolean }
   | { action: 'rotation'; value: Playlist }
   | { action: 'transition'; value: TransitionSettings }
@@ -25,6 +26,7 @@ type OutputBridge = {
   role: 'output'
   onCommand(callback: (command: Command, seq: number) => void): () => void
   publish(state: DesktopState): void
+  publishHand(preview: HandPreview): void
   showControls(): Promise<void>
 }
 
@@ -33,8 +35,10 @@ type ControlBridge = {
   command(command: Command): Promise<boolean>
   read(): Promise<DesktopState | null>
   onState(callback: (state: DesktopState) => void): () => void
+  onHand(callback: (preview: HandPreview) => void): () => void
   showOutput(): Promise<void>
   copyTitle(): Promise<void>
+  rebuild?(): Promise<string | null>
 }
 
 declare global {

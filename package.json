@@ -16,14 +16,17 @@
     "test": "vitest run",
     "prebuild": "node scripts/prepare-vision.mjs",
     "build": "vite build",
+    "postbuild": "node scripts/build-pwa.mjs",
+    "build:web": "npm run setup:models && npm run build",
     "setup:models": "node scripts/setup-model.mjs",
     "test:e2e": "playwright test",
     "perf:smoke": "playwright test --config playwright.perf.config.ts",
     "perf:benchmark": "node scripts/benchmark.mjs",
     "test:desktop": "playwright test --config playwright.desktop.config.ts",
-    "electron:dev": "npm run build && electron .",
+    "test:pwa": "playwright test --config playwright.pwa.config.ts",
+    "electron:dev": "node scripts/build-electron-dev.mjs a && electron . --snap-dev",
     "electron:build": "npm run build && node scripts/package-windows.mjs",
-    "validate": "npm run typecheck && npm run lint && npm test && npm run build && npm run test:e2e && npm run test:desktop && npm run perf:smoke"
+    "validate": "npm run typecheck && npm run lint && npm test && npm run build && npm run test:e2e && npm run test:desktop && npm run test:pwa && npm run perf:smoke"
   },
   "dependencies": {
     "@mediapipe/tasks-vision": "0.10.32",

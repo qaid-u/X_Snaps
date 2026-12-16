@@ -1,0 +1,10 @@
+# 10 — Snap tracking and landmark visualization
+
+2026-11-12. Refined the Windows and browser snap detector. It measures thumb and middle-finger movement in aspect-corrected palm units, checks release speed and palmward movement, and clears an armed pose on discontinuous tracking. The detector tolerates uncertain handedness labels and requires an open hand before rearming.
+
+Added **Show hand detection** under **Finger snaps**. The browser displays landmarks over the studio video. The Windows control window receives up to 12.5 landmark updates per second while enabled. It shows the 21 joints, the thumb and middle-finger gap, and the gesture phase. **Snap accepted** indicates an effect advance. The OBS window and recording canvas are kept clear of the guide.
+
+- `npm run validate` passed typecheck, ESLint, 14 unit tests, the production build, 11 Chrome integration tests, one Electron integration test, and the comparable performance smoke. The first gate exposed two older vision tests that could read the test engine before shader startup finished. Both now wait for the engine. Native Python validation passed 51 tests with two environment skips.
+- A synthetic landmark sequence produced one effect advance. The browser test checked the armed pose, confirmation, mirrored coordinates, and clean output. The Windows test verified that the control window received the diagram and that the OBS window contained only the output canvas.
+- On Windows with Chrome 157 and the RTX 3060 Laptop GPU, the 720p synthetic carousel had a 38.3 ms frame-interval p95 versus 37.4 ms in the comparable baseline, within the regression threshold. One of 108 intervals exceeded 50 ms. Average carousel render rate was 26.48 FPS, and accepted-trigger-to-draw p95 was 36.7 ms. The benchmark runs without camera input.
+- Built and tested the local portable executable at `release/SNAP-REALITY-0.1.0-win-x64-1794448136415/SNAP-REALITY.exe`. Physical snap accuracy and OBS Virtual Camera remain **NOT VERIFIED**. See the [hardware checklist](../../docs/OBS_SETUP.md).

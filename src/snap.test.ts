@@ -21,6 +21,18 @@ describe('snap recognizer', () => {
     expect(handGeometry(smaller)?.separation).toBeCloseTo(handGeometry(contact.points)!.separation)
   })
 
+  it('compensates for wide and portrait camera coordinates', () => {
+    for (const aspect of [16 / 9, 9 / 16]) {
+      const scaled = (hand: Hand): Hand => ({ ...hand, aspect,
+        points: hand.points.map(point => ({ ...point, y: .5 + (point.y - .5) * aspect })) })
+      expect(handGeometry(scaled(contact).points, aspect)?.separation).toBeCloseTo(handGeometry(contact.points)!.separation)
+      const detector = new SnapDetector()
+      detector.step(100, scaled(contact))
+      detector.step(167, scaled(contact))
+      expect(detector.step(234, scaled(release))).toBe(true)
+    }
+  })
+
   it('arms on two frames, accepts palmward release and holds cooldown', () => {
     const detector = new SnapDetector()
     expect(detector.step(100, contact)).toBe(false)
@@ -47,5 +59,34 @@ describe('snap recognizer', () => {
     detector.step(100, contact)
     detector.step(136, contact)
     expect(detector.step(300, release)).toBe(false)
+  })
+
+  it('rejects slow separation and same-handed tracking jumps', () => {
+    const detector = new SnapDetector()
+    detector.step(100, contact)
+    detector.step(136, contact)
+    detector.step(190, pose(.055, .28))
+    expect(detector.state).toBe('Release')
+    detector.step(242, pose(.07, .26))
+    expect(detector.step(275, pose(.079, .24))).toBe(false)
+    const jumped = { ...release, points: release.points.map(point => ({ ...point, x: point.x + .24 })) }
+    detector.step(320, contact)
+    detector.step(355, contact)
+    expect(detector.step(390, jumped)).toBe(false)
+  })
+
+  it('tolerates a brief uncertain handedness label and requires reopening to rearm', () => {
+    const detector = new SnapDetector()
+    detector.step(100, contact)
+    detector.step(136, { ...contact, side: 'Left', score: .51 })
+    expect(detector.step(169, release)).toBe(true)
+    detector.step(500, contact)
+    detector.step(840, contact)
+    detector.step(875, contact)
+    expect(detector.state).toBe('Idle')
+    expect(detector.step(910, release)).toBe(false)
+    detector.step(945, contact)
+    detector.step(980, contact)
+    expect(detector.step(1015, release)).toBe(true)
   })
 })
